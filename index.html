@@ -16,6 +16,8 @@
         href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
     <link rel="preload" as="image" href="images/user.png">
+    <link rel="preload" as="image" href="images/dev-hero-body.png">
+    <link rel="preload" as="image" href="images/dev-hero-hand.png">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -411,32 +413,61 @@
             <div class="dot-grid-decor dot-grid-tr"></div>
             <div class="edge-blush-pill"></div>
 
-            <!-- Full-Width Flowing Multi-Layered Bottom Silk Waves -->
-            <svg class="about-bottom-waves" viewBox="0 0 1440 240" preserveAspectRatio="none" fill="none">
-                <defs>
-                    <linearGradient id="botWaveGrad1" x1="0%" y1="40%" x2="100%" y2="50%">
-                        <stop offset="0%" stop-color="#ffb8cb" stop-opacity="0.24" />
-                        <stop offset="45%" stop-color="#ffd5e1" stop-opacity="0.18" />
-                        <stop offset="100%" stop-color="#ff8aa8" stop-opacity="0.48" />
-                    </linearGradient>
-                    <linearGradient id="botWaveGrad2" x1="0%" y1="60%" x2="100%" y2="30%">
-                        <stop offset="0%" stop-color="#ffa8bf" stop-opacity="0.3" />
-                        <stop offset="52%" stop-color="#ffc8d7" stop-opacity="0.22" />
-                        <stop offset="100%" stop-color="#ff6b93" stop-opacity="0.54" />
-                    </linearGradient>
-                    <linearGradient id="botWaveGrad3" x1="15%" y1="80%" x2="95%" y2="20%">
-                        <stop offset="0%" stop-color="#ffdbe5" stop-opacity="0.38" />
-                        <stop offset="60%" stop-color="#ff9ab4" stop-opacity="0.28" />
-                        <stop offset="100%" stop-color="#f94474" stop-opacity="0.6" />
-                    </linearGradient>
-                </defs>
-                <path d="M0 190 C210 120, 420 205, 680 140 C940 76, 1180 125, 1440 40 L1440 240 L0 240 Z"
-                    fill="url(#botWaveGrad1)" />
-                <path d="M0 212 C280 145, 530 220, 820 165 C1090 112, 1280 135, 1440 72 L1440 240 L0 240 Z"
-                    fill="url(#botWaveGrad2)" />
-                <path d="M0 226 C350 185, 640 232, 960 192 C1190 162, 1340 164, 1440 118 L1440 240 L0 240 Z"
-                    fill="url(#botWaveGrad3)" />
-            </svg>
+            <!-- Full-Width Flowing Multi-Layered Bottom Silk Waves & Rising Particles -->
+            <div class="about-bottom-waves">
+                <div class="bot-ambient-glow"></div>
+                <svg class="about-bottom-wave w1" viewBox="0 0 1440 240" preserveAspectRatio="none" fill="none">
+                    <defs>
+                        <linearGradient id="botWaveGrad1" x1="0%" y1="40%" x2="100%" y2="50%">
+                            <stop offset="0%" stop-color="#ffb8cb" stop-opacity="0.24" />
+                            <stop offset="45%" stop-color="#ffd5e1" stop-opacity="0.18" />
+                            <stop offset="100%" stop-color="#ff8aa8" stop-opacity="0.48" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M0 190 C210 120, 420 205, 680 140 C940 76, 1180 125, 1440 40 L1440 240 L0 240 Z"
+                        fill="url(#botWaveGrad1)" />
+                </svg>
+                <svg class="about-bottom-wave w2" viewBox="0 0 1440 240" preserveAspectRatio="none" fill="none">
+                    <defs>
+                        <linearGradient id="botWaveGrad2" x1="0%" y1="60%" x2="100%" y2="30%">
+                            <stop offset="0%" stop-color="#ffa8bf" stop-opacity="0.3" />
+                            <stop offset="52%" stop-color="#ffc8d7" stop-opacity="0.22" />
+                            <stop offset="100%" stop-color="#ff6b93" stop-opacity="0.54" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M0 212 C280 145, 530 220, 820 165 C1090 112, 1280 135, 1440 72 L1440 240 L0 240 Z"
+                        fill="url(#botWaveGrad2)" />
+                </svg>
+                <svg class="about-bottom-wave w3" viewBox="0 0 1440 240" preserveAspectRatio="none" fill="none">
+                    <defs>
+                        <linearGradient id="botWaveGrad3" x1="15%" y1="80%" x2="95%" y2="20%">
+                            <stop offset="0%" stop-color="#ffdbe5" stop-opacity="0.38" />
+                            <stop offset="60%" stop-color="#ff9ab4" stop-opacity="0.28" />
+                            <stop offset="100%" stop-color="#f94474" stop-opacity="0.6" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M0 226 C350 185, 640 232, 960 192 C1190 162, 1340 164, 1440 118 L1440 240 L0 240 Z"
+                        fill="url(#botWaveGrad3)" />
+                </svg>
+            </div>
+
+            <!-- Smooth Bottom Rising Bokeh Points & Frosted Silk Sparks -->
+            <div class="about-bottom-particles">
+                <span class="bot-particle is-orb bp-1"></span>
+                <span class="bot-particle is-spark bp-2"></span>
+                <span class="bot-particle is-ring bp-3"></span>
+                <span class="bot-particle is-orb bp-4"></span>
+                <span class="bot-particle is-dot bp-5"></span>
+                <span class="bot-particle is-spark bp-6"></span>
+                <span class="bot-particle is-ring bp-7"></span>
+                <span class="bot-particle is-orb bp-8"></span>
+                <span class="bot-particle is-dot bp-9"></span>
+                <span class="bot-particle is-ring bp-10"></span>
+                <span class="bot-particle is-spark bp-11"></span>
+                <span class="bot-particle is-orb bp-12"></span>
+                <span class="bot-particle is-dot bp-13"></span>
+                <span class="bot-particle is-ring bp-14"></span>
+            </div>
 
             <!-- Rising Mini Glass Bubbles & Rose Points along Left & Right Edges -->
             <div class="about-side-bubbles">
@@ -500,8 +531,8 @@
                 <!-- Left Margin Depth Rail: Clean Code | System Design | Product Thinking -->
                 <aside class="left-depth-rail" aria-label="Core engineering principles">
                     <svg class="left-rail-arc" viewBox="0 0 60 280" fill="none" aria-hidden="true">
-                        <path d="M46 18 C8 78, 8 202, 46 262" stroke="#f9a8bf" stroke-width="1.2"
-                            stroke-dasharray="4 4" stroke-linecap="round" opacity="0.65" />
+                        <path d="M46 18 C8 78, 8 202, 46 262" stroke="#f9a8bf" stroke-width="1.2" stroke-dasharray="4 4"
+                            stroke-linecap="round" opacity="0.65" />
                     </svg>
 
                     <div class="depth-node-item">
@@ -555,358 +586,375 @@
                 <div class="about-core-stage">
                     <!-- Upper 3-Column Stage: Left Intro | Center Tilted Portrait Card | Right Story/Skills/Stats -->
                     <div class="about-editorial-grid">
-                <!-- Column 1: Kicker, Bold Stacked Role Heading, Value Copy & Dual Action Pills -->
-                <div class="about-intro-col scroll-reveal is-visible">
-                    <div class="about-kicker-dash">
-                        <span class="kicker-bar" aria-hidden="true"></span>
-                        <span>ABOUT ME</span>
-                    </div>
-
-                    <h2 class="about-display-title">
-                        Full Stack<br>
-                        <span class="title-rose">Developer</span>
-                    </h2>
-                    <span class="title-rose-underline" aria-hidden="true"></span>
-
-                    <p class="about-lead-copy">
-                        I build modern, scalable ERP platforms, SaaS systems, and AI-powered web applications that solve
-                        real-world problems with clean UI and robust architecture.
-                    </p>
-
-                    <div class="about-cta-row">
-                        <a href="mailto:lokeshwagh675@gmail.com" class="about-btn-primary" id="aboutContactBtn">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"
-                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="m22 2-7 20-4-9-9-4Z" />
-                                <path d="M22 2 11 13" />
-                            </svg>
-                            <span>Get in Touch</span>
-                        </a>
-
-                        <a href="mailto:lokeshwagh675@gmail.com?subject=Resume%20Request%20-%20Lokesh%20Wagh"
-                            class="about-btn-secondary" id="aboutResumeBtn">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                                <polyline points="7 10 12 15 17 10" />
-                                <line x1="12" y1="15" x2="12" y2="3" />
-                            </svg>
-                            <span>Resume</span>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Column 2: Signature Layered Tilted Blush Frame + Cutout Portrait + Floating Availability Badge -->
-                <div class="about-portrait-col scroll-reveal is-visible">
-                    <div class="about-card-stage" id="aboutPortraitStage">
-                        <div class="portrait-tilt-back" id="portraitPortalLayers" aria-hidden="true">
-                            <div class="tilt-card-rear"></div>
-                            <div class="tilt-card-mid"></div>
-                        </div>
-
-                        <!-- Coral Accent Spark Ticks (Top-Right of Head) -->
-                        <svg class="portrait-spark-ticks" viewBox="0 0 36 36" fill="none" aria-hidden="true">
-                            <line x1="6" y1="24" x2="12" y2="8" stroke="#ff2e63" stroke-width="2.6"
-                                stroke-linecap="round" />
-                            <line x1="15" y1="28" x2="26" y2="14" stroke="#ff2e63" stroke-width="2.6"
-                                stroke-linecap="round" />
-                            <line x1="20" y1="33" x2="32" y2="27" stroke="#ff2e63" stroke-width="2.6"
-                                stroke-linecap="round" />
-                        </svg>
-
-                        <!-- Main Tilted White-Bordered Blush Card + Cropped Studio Portrait -->
-                        <div class="portrait-tilt-card" id="aboutPortraitParallax">
-                            <div class="portrait-card-bg" aria-hidden="true"></div>
-                            <div class="portrait-photo-clip">
-                                <img class="about-user-photo" src="images/user.png"
-                                    alt="Lokesh Wagh - Full Stack Developer" loading="eager" decoding="sync"
-                                    fetchpriority="high" />
+                        <!-- Column 1: Kicker, Bold Stacked Role Heading, Value Copy & Dual Action Pills -->
+                        <div class="about-intro-col scroll-reveal is-visible">
+                            <div class="about-kicker-dash">
+                                <span class="kicker-bar" aria-hidden="true"></span>
+                                <span>ABOUT ME</span>
                             </div>
-                        </div>
 
-                        <!-- Floating Bottom-Right Live Availability Pill -->
-                        <div class="availability-float-badge">
-                            <span class="avail-dot" aria-hidden="true"></span>
-                            <span>Available for<br><strong>Opportunities</strong></span>
-                        </div>
-                    </div>
-                </div>
+                            <h2 class="about-display-title">
+                                Full Stack<br>
+                                <span class="title-rose">Developer</span>
+                            </h2>
+                            <span class="title-rose-underline" aria-hidden="true"></span>
 
-                <!-- Column 3: My Story | Skills & Expertise | Quick Highlights 4-Stat Strip -->
-                <div class="about-details-col scroll-reveal is-visible">
-                    <!-- 1. My Story -->
-                    <section class="editorial-block story-block" aria-labelledby="aboutStoryTitle">
-                        <div class="block-head-row">
-                            <div class="block-head-left">
-                                <span class="sec-mini-icon">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
-                                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
-                                    </svg>
-                                </span>
-                                <h3 id="aboutStoryTitle">My Story</h3>
-                            </div>
-                            <span class="status-tag-pill">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
-                                    <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" />
-                                    <line x1="6" y1="2" x2="6" y2="4" />
-                                    <line x1="10" y1="2" x2="10" y2="4" />
-                                    <line x1="14" y1="2" x2="14" y2="4" />
-                                </svg>
-                                <span>Problem Solver</span>
-                            </span>
-                        </div>
-                        <p class="story-copy">
-                            I'm <strong>Lokesh Wagh</strong>, a Full Stack Developer from Amravati &amp; Nagpur, India
-                            building production systems at <strong>VarnueAI</strong> &amp; previously
-                            <strong>HashedBit</strong>. I enjoy crafting clean React UIs, multi-tenant architectures, and
-                            impactful products.
-                        </p>
-                    </section>
+                            <p class="about-lead-copy">
+                                I build modern, scalable ERP platforms, SaaS systems, and AI-powered web applications
+                                that solve
+                                real-world problems with clean UI and robust architecture.
+                            </p>
 
-                    <!-- 2. Skills & Expertise -->
-                    <section class="editorial-block skills-block" aria-labelledby="aboutSkillsTitle">
-                        <div class="block-head-row">
-                            <div class="block-head-left">
-                                <span class="sec-mini-icon">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                        <line x1="18" y1="20" x2="18" y2="10" />
-                                        <line x1="12" y1="20" x2="12" y2="4" />
-                                        <line x1="6" y1="20" x2="6" y2="14" />
-                                    </svg>
-                                </span>
-                                <h3 id="aboutSkillsTitle">Skills &amp; Expertise</h3>
-                            </div>
-                            <button type="button" class="view-all-btn" id="viewAllSkillsBtn" aria-expanded="false">
-                                <span>View All</span>
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <line x1="5" y1="12" x2="19" y2="12" />
-                                    <polyline points="12 5 19 12 12 19" />
-                                </svg>
-                            </button>
-                        </div>
-
-                        <div class="skills-pill-row">
-                            <span class="skill-tag tag-rose" title="React, Node.js, Express, REST APIs">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <polyline points="16 18 22 12 16 6" />
-                                    <polyline points="8 6 2 12 8 18" />
-                                </svg>
-                                <span>Full Stack Dev</span>
-                            </span>
-
-                            <span class="skill-tag tag-amber" title="React, TypeScript, Tailwind CSS, React Native">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M12 19l7-7 3 3-7 7-3-3z" />
-                                    <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
-                                    <path d="M2 2l7.586 7.586" />
-                                </svg>
-                                <span>React &amp; UI/UX</span>
-                            </span>
-
-                            <span class="skill-tag tag-sky" title="PostgreSQL, MySQL, MongoDB, Multi-Tenant RBAC">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <polygon points="12 2 2 7 12 12 22 7 12 2" />
-                                    <polyline points="2 17 12 22 22 17" />
-                                    <polyline points="2 12 12 17 22 12" />
-                                </svg>
-                                <span>System Design</span>
-                            </span>
-
-                            <span class="skill-tag tag-violet" title="AI Search, Resume Eval, Mock Interview Workflows">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <rect x="4" y="4" width="16" height="16" rx="4" />
-                                    <circle cx="9" cy="10" r="1" fill="currentColor" />
-                                    <circle cx="15" cy="10" r="1" fill="currentColor" />
-                                    <path d="M9 15h6" />
-                                </svg>
-                                <span>AI Integration</span>
-                            </span>
-                        </div>
-
-                        <div class="skills-drawer-panel" id="skillsDrawerPanel" hidden>
-                            <span>React &amp; React Native</span>
-                            <span>Node.js &amp; Express</span>
-                            <span>TypeScript</span>
-                            <span>PostgreSQL &amp; MySQL</span>
-                            <span>MongoDB</span>
-                            <span>Sequelize ORM</span>
-                            <span>JWT &amp; Multi-Tenant RBAC</span>
-                            <span>Tailwind CSS</span>
-                            <span>REST APIs &amp; OOPs</span>
-                            <span>Git, GitHub &amp; Firebase</span>
-                        </div>
-                    </section>
-
-                    <!-- 3. Quick Highlights (4 Clean Stats with Vertical Dividers) -->
-                    <section class="editorial-block highlights-block" aria-labelledby="aboutHighlightsTitle">
-                        <div class="block-head-row compact">
-                            <div class="block-head-left">
-                                <span class="sec-bolt-icon">
+                            <div class="about-cta-row">
+                                <a href="mailto:lokeshwagh675@gmail.com" class="about-btn-primary" id="aboutContactBtn">
                                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"
                                         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                                        <path d="m22 2-7 20-4-9-9-4Z" />
+                                        <path d="M22 2 11 13" />
                                     </svg>
-                                </span>
-                                <h3 id="aboutHighlightsTitle">Quick Highlights</h3>
+                                    <span>Get in Touch</span>
+                                </a>
+
+                                <a href="mailto:lokeshwagh675@gmail.com?subject=Resume%20Request%20-%20Lokesh%20Wagh"
+                                    class="about-btn-secondary" id="aboutResumeBtn">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                                        <polyline points="7 10 12 15 17 10" />
+                                        <line x1="12" y1="15" x2="12" y2="3" />
+                                    </svg>
+                                    <span>Resume</span>
+                                </a>
                             </div>
                         </div>
 
-                        <div class="stats-strip-grid">
-                            <div class="stat-strip-cell kpi-card">
-                                <div class="kpi-icon">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                        <polyline points="16 18 22 12 16 6" />
-                                        <polyline points="8 6 2 12 8 18" />
-                                    </svg>
+                        <!-- Column 2: Signature Layered Tilted Blush Frame + Cutout Portrait + Floating Availability Badge -->
+                        <div class="about-portrait-col scroll-reveal is-visible">
+                            <div class="about-card-stage" id="aboutPortraitStage">
+                                <div class="portrait-tilt-back" id="portraitPortalLayers" aria-hidden="true">
+                                    <div class="tilt-card-rear"></div>
+                                    <div class="tilt-card-mid"></div>
                                 </div>
-                                <strong class="kpi-val" data-target="10" data-split="6" data-mode="split"
-                                    data-suffix="+">10+</strong>
-                                <span class="kpi-lbl">Modules</span>
-                            </div>
 
-                            <div class="stat-strip-cell kpi-card">
-                                <div class="kpi-icon">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-                                        <circle cx="9" cy="7" r="4" />
-                                        <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
-                                        <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-                                    </svg>
-                                </div>
-                                <strong class="kpi-val" data-target="5" data-split="3" data-mode="split"
-                                    data-suffix="+">5+</strong>
-                                <span class="kpi-lbl">Workflows</span>
-                            </div>
-
-                            <div class="stat-strip-cell kpi-card">
-                                <div class="kpi-icon">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                        <polygon
-                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-                                    </svg>
-                                </div>
-                                <strong class="kpi-val" data-target="4" data-mode="normal" data-star="true">4<span
-                                        class="kpi-star">★</span></strong>
-                                <span class="kpi-lbl">AI Features</span>
-                            </div>
-
-                            <div class="stat-strip-cell kpi-card">
-                                <div class="kpi-icon">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                        <rect x="3" y="4" width="18" height="18" rx="2" />
-                                        <line x1="16" y1="2" x2="16" y2="6" />
-                                        <line x1="8" y1="2" x2="8" y2="6" />
-                                        <line x1="3" y1="10" x2="21" y2="10" />
-                                    </svg>
-                                </div>
-                                <strong class="kpi-val" data-target="100" data-mode="normal"
-                                    data-suffix="%">100%</strong>
-                                <span class="kpi-lbl">Prod. Focus</span>
-                            </div>
-                        </div>
-                    </section>
-                </div>
-            </div>
-
-            <!-- Bottom Row: Elevated My Journey Card with 5 Connected Milestones -->
-            <div class="about-bottom-band">
-                <div class="journey-card scroll-reveal is-visible">
-                    <div class="journey-intro">
-                        <div class="journey-head-row">
-                            <span class="journey-target-icon">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <circle cx="12" cy="12" r="9" />
-                                    <circle cx="12" cy="12" r="4.5" />
-                                    <circle cx="12" cy="12" r="1.2" fill="currentColor" />
+                                <!-- Coral Accent Spark Ticks (Top-Right of Head) -->
+                                <svg class="portrait-spark-ticks" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                                    <line x1="6" y1="24" x2="12" y2="8" stroke="#ff2e63" stroke-width="2.6"
+                                        stroke-linecap="round" />
+                                    <line x1="15" y1="28" x2="26" y2="14" stroke="#ff2e63" stroke-width="2.6"
+                                        stroke-linecap="round" />
+                                    <line x1="20" y1="33" x2="32" y2="27" stroke="#ff2e63" stroke-width="2.6"
+                                        stroke-linecap="round" />
                                 </svg>
-                            </span>
-                            <h3>My Journey</h3>
+
+                                <!-- Main Tilted White-Bordered Blush Card + Cropped Studio Portrait -->
+                                <div class="portrait-tilt-card" id="aboutPortraitParallax">
+                                    <div class="portrait-card-bg" aria-hidden="true"></div>
+                                    <div class="portrait-photo-clip">
+                                        <img class="about-user-photo" src="images/user.png"
+                                            alt="Lokesh Wagh - Full Stack Developer" loading="eager" decoding="sync"
+                                            fetchpriority="high" />
+                                    </div>
+                                </div>
+
+                                <!-- Floating Bottom-Right Live Availability Pill -->
+                                <div class="availability-float-badge">
+                                    <span class="avail-dot" aria-hidden="true"></span>
+                                    <span>Available for<br><strong>Opportunities</strong></span>
+                                </div>
+                            </div>
                         </div>
-                        <p>A quick look at my learning and engineering milestones so far.</p>
+
+                        <!-- Column 3: My Story | Skills & Expertise | Quick Highlights 4-Stat Strip -->
+                        <div class="about-details-col scroll-reveal is-visible">
+                            <!-- 1. My Story -->
+                            <section class="editorial-block story-block" aria-labelledby="aboutStoryTitle">
+                                <div class="block-head-row">
+                                    <div class="block-head-left">
+                                        <span class="sec-mini-icon">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                                                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                                            </svg>
+                                        </span>
+                                        <h3 id="aboutStoryTitle">My Story</h3>
+                                    </div>
+                                    <span class="status-tag-pill">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
+                                            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" />
+                                            <line x1="6" y1="2" x2="6" y2="4" />
+                                            <line x1="10" y1="2" x2="10" y2="4" />
+                                            <line x1="14" y1="2" x2="14" y2="4" />
+                                        </svg>
+                                        <span>Problem Solver</span>
+                                    </span>
+                                </div>
+                                <p class="story-copy">
+                                    I'm <strong>Lokesh Wagh</strong>, a Full Stack Developer from Amravati &amp; Nagpur,
+                                    India
+                                    building production systems at <strong>VarnueAI</strong> &amp; previously
+                                    <strong>HashedBit</strong>. I enjoy crafting clean React UIs, multi-tenant
+                                    architectures, and
+                                    impactful products.
+                                </p>
+                            </section>
+
+                            <!-- 2. Skills & Expertise -->
+                            <section class="editorial-block skills-block" aria-labelledby="aboutSkillsTitle">
+                                <div class="block-head-row">
+                                    <div class="block-head-left">
+                                        <span class="sec-mini-icon">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                <line x1="18" y1="20" x2="18" y2="10" />
+                                                <line x1="12" y1="20" x2="12" y2="4" />
+                                                <line x1="6" y1="20" x2="6" y2="14" />
+                                            </svg>
+                                        </span>
+                                        <h3 id="aboutSkillsTitle">Skills &amp; Expertise</h3>
+                                    </div>
+                                    <button type="button" class="view-all-btn" id="viewAllSkillsBtn"
+                                        aria-expanded="false">
+                                        <span>View All</span>
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <line x1="5" y1="12" x2="19" y2="12" />
+                                            <polyline points="12 5 19 12 12 19" />
+                                        </svg>
+                                    </button>
+                                </div>
+
+                                <div class="skills-pill-row">
+                                    <span class="skill-tag tag-rose" title="React, Node.js, Express, REST APIs">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <polyline points="16 18 22 12 16 6" />
+                                            <polyline points="8 6 2 12 8 18" />
+                                        </svg>
+                                        <span>Full Stack Dev</span>
+                                    </span>
+
+                                    <span class="skill-tag tag-amber"
+                                        title="React, TypeScript, Tailwind CSS, React Native">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                                            <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                                            <path d="M2 2l7.586 7.586" />
+                                        </svg>
+                                        <span>React &amp; UI/UX</span>
+                                    </span>
+
+                                    <span class="skill-tag tag-sky"
+                                        title="PostgreSQL, MySQL, MongoDB, Multi-Tenant RBAC">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                                            <polyline points="2 17 12 22 22 17" />
+                                            <polyline points="2 12 12 17 22 12" />
+                                        </svg>
+                                        <span>System Design</span>
+                                    </span>
+
+                                    <span class="skill-tag tag-violet"
+                                        title="AI Search, Resume Eval, Mock Interview Workflows">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <rect x="4" y="4" width="16" height="16" rx="4" />
+                                            <circle cx="9" cy="10" r="1" fill="currentColor" />
+                                            <circle cx="15" cy="10" r="1" fill="currentColor" />
+                                            <path d="M9 15h6" />
+                                        </svg>
+                                        <span>AI Integration</span>
+                                    </span>
+                                </div>
+
+                                <div class="skills-drawer-panel" id="skillsDrawerPanel" hidden>
+                                    <span>React &amp; React Native</span>
+                                    <span>Node.js &amp; Express</span>
+                                    <span>TypeScript</span>
+                                    <span>PostgreSQL &amp; MySQL</span>
+                                    <span>MongoDB</span>
+                                    <span>Sequelize ORM</span>
+                                    <span>JWT &amp; Multi-Tenant RBAC</span>
+                                    <span>Tailwind CSS</span>
+                                    <span>REST APIs &amp; OOPs</span>
+                                    <span>Git, GitHub &amp; Firebase</span>
+                                </div>
+                            </section>
+
+                            <!-- 3. Quick Highlights (4 Clean Stats with Vertical Dividers) -->
+                            <section class="editorial-block highlights-block" aria-labelledby="aboutHighlightsTitle">
+                                <div class="block-head-row compact">
+                                    <div class="block-head-left">
+                                        <span class="sec-bolt-icon">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"
+                                                aria-hidden="true">
+                                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                                            </svg>
+                                        </span>
+                                        <h3 id="aboutHighlightsTitle">Quick Highlights</h3>
+                                    </div>
+                                </div>
+
+                                <div class="stats-strip-grid">
+                                    <div class="stat-strip-cell kpi-card">
+                                        <div class="kpi-icon">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                <polyline points="16 18 22 12 16 6" />
+                                                <polyline points="8 6 2 12 8 18" />
+                                            </svg>
+                                        </div>
+                                        <strong class="kpi-val" data-target="10" data-split="6" data-mode="split"
+                                            data-suffix="+">10+</strong>
+                                        <span class="kpi-lbl">Modules</span>
+                                    </div>
+
+                                    <div class="stat-strip-cell kpi-card">
+                                        <div class="kpi-icon">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                                                <circle cx="9" cy="7" r="4" />
+                                                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                                            </svg>
+                                        </div>
+                                        <strong class="kpi-val" data-target="5" data-split="3" data-mode="split"
+                                            data-suffix="+">5+</strong>
+                                        <span class="kpi-lbl">Workflows</span>
+                                    </div>
+
+                                    <div class="stat-strip-cell kpi-card">
+                                        <div class="kpi-icon">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                <polygon
+                                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                            </svg>
+                                        </div>
+                                        <strong class="kpi-val" data-target="4" data-mode="normal"
+                                            data-star="true">4<span class="kpi-star">★</span></strong>
+                                        <span class="kpi-lbl">AI Features</span>
+                                    </div>
+
+                                    <div class="stat-strip-cell kpi-card">
+                                        <div class="kpi-icon">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                                <rect x="3" y="4" width="18" height="18" rx="2" />
+                                                <line x1="16" y1="2" x2="16" y2="6" />
+                                                <line x1="8" y1="2" x2="8" y2="6" />
+                                                <line x1="3" y1="10" x2="21" y2="10" />
+                                            </svg>
+                                        </div>
+                                        <strong class="kpi-val" data-target="100" data-mode="normal"
+                                            data-suffix="%">100%</strong>
+                                        <span class="kpi-lbl">Prod. Focus</span>
+                                    </div>
+                                </div>
+                            </section>
+                        </div>
                     </div>
 
-                    <div class="journey-track">
-                        <div class="journey-connector" aria-hidden="true"></div>
-
-                        <div class="journey-step">
-                            <div class="journey-node">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-                                    <path d="M6 12v5c3 3 9 3 12 0v-5" />
-                                </svg>
+                    <!-- Bottom Row: Elevated My Journey Card with 5 Connected Milestones -->
+                    <div class="about-bottom-band">
+                        <div class="journey-card scroll-reveal is-visible">
+                            <div class="journey-intro">
+                                <div class="journey-head-row">
+                                    <span class="journey-target-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <circle cx="12" cy="12" r="9" />
+                                            <circle cx="12" cy="12" r="4.5" />
+                                            <circle cx="12" cy="12" r="1.2" fill="currentColor" />
+                                        </svg>
+                                    </span>
+                                    <h3>My Journey</h3>
+                                </div>
+                                <p>A quick look at my learning and engineering milestones so far.</p>
                             </div>
-                            <strong class="journey-year">2021 – 2025</strong>
-                            <span class="journey-desc">B.E. Computer Science · Sipna (73%)</span>
-                        </div>
 
-                        <div class="journey-step">
-                            <div class="journey-node">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <polyline points="16 18 22 12 16 6" />
-                                    <polyline points="8 6 2 12 8 18" />
-                                </svg>
-                            </div>
-                            <strong class="journey-year">Research</strong>
-                            <span class="journey-desc">IJIRT Published &amp; Hashnode Author</span>
-                        </div>
+                            <div class="journey-track">
+                                <div class="journey-step j-step-1">
+                                    <span class="journey-seg" aria-hidden="true"><span
+                                            class="journey-seg-fill"></span></span>
+                                    <div class="journey-node">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                                            <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                                        </svg>
+                                    </div>
+                                    <strong class="journey-year">2021 – 2025</strong>
+                                    <span class="journey-desc">B.E. Computer Science · Sipna (73%)</span>
+                                </div>
 
-                        <div class="journey-step">
-                            <div class="journey-node">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <polygon points="12 2 2 7 12 12 22 7 12 2" />
-                                    <polyline points="2 17 12 22 22 17" />
-                                    <polyline points="2 12 12 17 22 12" />
-                                </svg>
-                            </div>
-                            <strong class="journey-year">Jul – Nov 2025</strong>
-                            <span class="journey-desc">HashedBit Innovation · React &amp; TS</span>
-                        </div>
+                                <div class="journey-step j-step-2">
+                                    <span class="journey-seg" aria-hidden="true"><span
+                                            class="journey-seg-fill"></span></span>
+                                    <div class="journey-node">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <polyline points="16 18 22 12 16 6" />
+                                            <polyline points="8 6 2 12 8 18" />
+                                        </svg>
+                                    </div>
+                                    <strong class="journey-year">Research</strong>
+                                    <span class="journey-desc">IJIRT Published &amp; Hashnode Author</span>
+                                </div>
 
-                        <div class="journey-step">
-                            <div class="journey-node">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
-                                    <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
-                                </svg>
-                            </div>
-                            <strong class="journey-year">SaaS &amp; AI</strong>
-                            <span class="journey-desc">AssetSphere &amp; Talent-Bridge AI</span>
-                        </div>
+                                <div class="journey-step j-step-3">
+                                    <span class="journey-seg" aria-hidden="true"><span
+                                            class="journey-seg-fill"></span></span>
+                                    <div class="journey-node">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                                            <polyline points="2 17 12 22 22 17" />
+                                            <polyline points="2 12 12 17 22 12" />
+                                        </svg>
+                                    </div>
+                                    <strong class="journey-year">Jul – Nov 2025</strong>
+                                    <span class="journey-desc">HashedBit Innovation · React &amp; TS</span>
+                                </div>
 
-                        <div class="journey-step is-current">
-                            <div class="journey-node active">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <circle cx="12" cy="12" r="9" />
-                                    <circle cx="12" cy="12" r="4.5" />
-                                    <circle cx="12" cy="12" r="1.2" fill="currentColor" />
-                                </svg>
+                                <div class="journey-step j-step-4">
+                                    <span class="journey-seg journey-seg-last" aria-hidden="true"><span
+                                            class="journey-seg-fill"></span></span>
+                                    <div class="journey-node">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path
+                                                d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+                                            <path
+                                                d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+                                        </svg>
+                                    </div>
+                                    <strong class="journey-year">SaaS &amp; AI</strong>
+                                    <span class="journey-desc">AssetSphere &amp; Talent-Bridge AI</span>
+                                </div>
+
+                                <div class="journey-step j-step-5 is-current">
+                                    <span class="journey-current-glow" aria-hidden="true"></span>
+                                    <div class="journey-node active">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <circle cx="12" cy="12" r="9" />
+                                            <circle cx="12" cy="12" r="4.5" />
+                                            <circle cx="12" cy="12" r="1.2" fill="currentColor" />
+                                        </svg>
+                                    </div>
+                                    <strong class="journey-year">Dec 2025 – Now</strong>
+                                    <span class="journey-desc">Full Stack Developer @ VarnueAI</span>
+                                </div>
                             </div>
-                            <strong class="journey-year">Dec 2025 – Now</strong>
-                            <span class="journey-desc">Full Stack Developer @ VarnueAI</span>
                         </div>
                     </div>
-                </div>
-            </div>
 
                     <!-- Bottom Row 2: Seamless Horizontal Right-to-Left Tech Stack Marquee -->
                     <div class="about-tech-band">
@@ -978,7 +1026,8 @@
                                         </svg>
                                     </div>
 
-                                    <div class="tech-bar-tile" data-name="Tailwind CSS" title="Tailwind CSS" tabindex="0">
+                                    <div class="tech-bar-tile" data-name="Tailwind CSS" title="Tailwind CSS"
+                                        tabindex="0">
                                         <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
                                             <path
                                                 d="M12.5 17 C14 13, 17 11.2, 21.2 11.8 C24 12.2, 25.5 14, 27.2 15.5 C28.5 16.5, 30 16.7, 31.8 15 C30.4 19, 27.5 20.8, 23.2 20.2 C20.4 19.8, 18.9 18, 17.2 16.5 C15.9 15.5, 14.4 15.3, 12.5 17 Z"
@@ -1022,8 +1071,8 @@
                                         </svg>
                                     </div>
 
-                                    <div class="tech-bar-tile" data-name="Firebase" title="Firebase &amp; Realtime Cloud"
-                                        tabindex="0">
+                                    <div class="tech-bar-tile" data-name="Firebase"
+                                        title="Firebase &amp; Realtime Cloud" tabindex="0">
                                         <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
                                             <path d="M12 29 L16 10 L21.5 18.5 L12 29 Z" fill="#f59e0b" />
                                             <path d="M12 29 L25.5 13 L29 29 L20.5 33.5 L12 29 Z" fill="#fbbf24" />
@@ -1173,78 +1222,153 @@
                     </div>
                 </div>
 
-                <!-- Right Margin Depth Art: Floating 3D Isometric Dev Card + Handwritten Tagline -->
+                <!-- Right Margin Depth Art: Floating 3D Cartoon Developer on Glowing Levitation Platform -->
                 <aside class="right-depth-scene" aria-hidden="true">
-                    <div class="iso-stage-wrap">
-                        <svg class="iso-workspace-svg" viewBox="0 0 210 215" fill="none">
+                    <div class="dev-cartoon-stage">
+                        <div class="dev-stage-aura"></div>
+
+                        <!-- Bottom 3D Glowing Pink Levitation Disc Ring -->
+                        <svg class="dev-hover-pad" viewBox="0 0 220 74" fill="none">
                             <defs>
-                                <linearGradient id="isoBaseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                                    <stop offset="0%" stop-color="#ffe5ed" />
-                                    <stop offset="100%" stop-color="#ffc3d5" />
+                                <radialGradient id="padFloorGlow" cx="50%" cy="55%" r="50%">
+                                    <stop offset="0%" stop-color="#ff2e63" stop-opacity="0.34" />
+                                    <stop offset="65%" stop-color="#ff85b3" stop-opacity="0.14" />
+                                    <stop offset="100%" stop-color="#ff2e63" stop-opacity="0" />
+                                </radialGradient>
+                                <linearGradient id="padRimTop" x1="10%" y1="0%" x2="90%" y2="100%">
+                                    <stop offset="0%" stop-color="#ff9ec4" />
+                                    <stop offset="50%" stop-color="#ff3b78" />
+                                    <stop offset="100%" stop-color="#db2777" />
                                 </linearGradient>
-                                <linearGradient id="isoScreenDark" x1="0%" y1="0%" x2="100%" y2="100%">
-                                    <stop offset="0%" stop-color="#271422" />
-                                    <stop offset="100%" stop-color="#130b14" />
-                                </linearGradient>
-                                <linearGradient id="isoFrontCard" x1="0%" y1="0%" x2="100%" y2="100%">
-                                    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96" />
-                                    <stop offset="100%" stop-color="#fff0f5" stop-opacity="0.92" />
+                                <linearGradient id="padRimSide" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#9d174d" />
+                                    <stop offset="50%" stop-color="#e11d48" />
+                                    <stop offset="100%" stop-color="#be185d" />
                                 </linearGradient>
                             </defs>
-
-                            <!-- Isometric Glowing Base Pad -->
-                            <path d="M18 148 L108 106 L192 146 L102 188 Z" fill="url(#isoBaseGrad)" />
-                            <path d="M18 148 L102 188 L102 198 L18 158 Z" fill="#ffb1c7" />
-                            <path d="M102 188 L192 146 L192 156 L102 198 Z" fill="#ff96b5" />
-
-                            <!-- Floating Code Angle Mini Tile -->
-                            <g class="iso-float-tile">
-                                <rect x="14" y="92" width="38" height="32" rx="8"
-                                    transform="skewY(-22) translate(0, 12)" fill="#fff5f8" stroke="#ffb8cd"
-                                    stroke-width="1.2" />
-                                <text x="33" y="106" text-anchor="middle" fill="#ff2e63"
-                                    font-family="Plus Jakarta Sans, sans-serif" font-size="11"
-                                    font-weight="800">&lt;/&gt;</text>
-                            </g>
-
-                            <!-- Isometric Dark Code Window Screen -->
-                            <g transform="skewY(-22) translate(46, 56)">
-                                <rect x="0" y="0" width="114" height="84" rx="10" fill="url(#isoScreenDark)"
-                                    stroke="#3d2438" stroke-width="1.4" />
-                                <circle cx="14" cy="12" r="2.6" fill="#ff5f7e" />
-                                <circle cx="23" cy="12" r="2.6" fill="#fbbf24" />
-                                <circle cx="32" cy="12" r="2.6" fill="#34d399" />
-                                <rect x="14" y="25" width="46" height="4.5" rx="2.2" fill="#ff477e" />
-                                <rect x="64" y="25" width="28" height="4.5" rx="2.2" fill="#60a5fa" />
-                                <rect x="22" y="36" width="66" height="4.5" rx="2.2" fill="#a78bfa" />
-                                <rect x="22" y="47" width="40" height="4.5" rx="2.2" fill="#34d399" />
-                                <rect x="66" y="47" width="34" height="4.5" rx="2.2" fill="#cbd5e1" opacity="0.55" />
-                                <rect x="14" y="58" width="54" height="4.5" rx="2.2" fill="#fb7185" />
-                            </g>
-
-                            <!-- Front Overlapping Isometric Light UI Window -->
-                            <g transform="skewY(-22) translate(86, 108)">
-                                <rect x="0" y="0" width="96" height="62" rx="9" fill="url(#isoFrontCard)"
-                                    stroke="#ffc2d4" stroke-width="1.3" />
-                                <rect x="10" y="11" width="34" height="5" rx="2.5" fill="#ff2e63" />
-                                <rect x="10" y="22" width="74" height="14" rx="4" fill="#ffe6ee" />
-                                <rect x="10" y="42" width="34" height="11" rx="3.5" fill="#ffeef3" />
-                                <rect x="49" y="42" width="35" height="11" rx="3.5" fill="#e0e7ff" />
-                            </g>
+                            <ellipse cx="110" cy="46" rx="96" ry="24" fill="url(#padFloorGlow)" />
+                            <!-- 3D Extruded Outer Rim -->
+                            <path
+                                d="M22 33 C22 50, 61 63, 110 63 C159 63, 198 50, 198 33 L198 40 C198 57, 159 70, 110 70 C61 70, 22 57, 22 40 Z"
+                                fill="url(#padRimSide)" />
+                            <!-- Glossy Outer Top Ring -->
+                            <ellipse cx="110" cy="33" rx="88" ry="26" fill="url(#padRimTop)" stroke="#ffd6e7"
+                                stroke-width="1.2" />
+                            <!-- Cutout Inner Glow Ring -->
+                            <ellipse cx="110" cy="33" rx="56" ry="15" fill="#fff5f9" stroke="#f43f5e" stroke-width="1.4"
+                                opacity="0.92" />
+                            <ellipse cx="110" cy="33" rx="50" ry="12" fill="rgba(255, 46, 99, 0.08)" />
                         </svg>
-                    </div>
 
-                    <div class="right-depth-doodle">
-                        <svg class="depth-doodle-arrow" viewBox="0 0 28 32" fill="none">
-                            <path d="M8 28 C8 16, 13 9, 22 6" stroke="#3f3f46" stroke-width="1.6"
-                                stroke-linecap="round" />
-                            <path d="M16 5 L23 6 L20 12" stroke="#3f3f46" stroke-width="1.6" stroke-linecap="round"
-                                stroke-linejoin="round" />
+                        <!-- Sweeping Back Orbit Ring Arc -->
+                        <svg class="dev-orbit-svg is-back" viewBox="0 0 240 240" fill="none">
+                            <path d="M22 148 C18 118, 62 96, 120 96 C178 96, 222 118, 218 148" stroke="#ff6ba0"
+                                stroke-width="2" stroke-linecap="round" opacity="0.48" />
+                            <path d="M36 154 C32 130, 70 110, 120 110 C170 110, 208 130, 204 154" stroke="#f472b6"
+                                stroke-width="1.2" stroke-dasharray="6 8" stroke-linecap="round" opacity="0.55" />
                         </svg>
-                        <div class="depth-doodle-lines">
-                            <span>Design &harr; Develop</span>
-                            <span>Architect &harr; Scale</span>
+
+                        <!-- Top-Right Holographic </> Card (Behind Shoulder) -->
+                        <div class="holo-card holo-top-right">
+                            <span class="holo-code-tag">&lt;/&gt;</span>
+                            <span class="holo-mini-line"></span>
                         </div>
+
+                        <!-- Floating 3D Isometric Cubes (Back Layer) -->
+                        <svg class="dev-cube dc1" viewBox="0 0 32 32" fill="none">
+                            <polygon points="16,3 28,9 16,15 4,9" fill="#6b21a8" />
+                            <polygon points="4,9 16,15 16,28 4,22" fill="#3b0764" />
+                            <polygon points="16,15 28,9 28,22 16,28" fill="#581c87" />
+                        </svg>
+                        <svg class="dev-cube dc2" viewBox="0 0 32 32" fill="none">
+                            <polygon points="16,4 27,10 16,16 5,10" fill="#ffe4f2" />
+                            <polygon points="5,10 16,16 16,27 5,21" fill="#f9a8d4" />
+                            <polygon points="16,16 27,10 27,21 16,27" fill="#f472b6" />
+                        </svg>
+
+                        <!-- Draggable Levitating Cartoon Developer Actively Typing on Laptop -->
+                        <div class="dev-drag-actor" id="devDragActor" role="img"
+                            aria-label="Interactive developer typing on laptop — drag anywhere">
+                            <div class="dev-character-wrap">
+                                <div class="dev-laptop-glow"></div>
+                                <div class="dev-character-type-bob">
+                                    <img src="images/dev-hero-body.png" alt="Developer typing on laptop"
+                                        class="dev-character-img" loading="eager" decoding="async" draggable="false">
+                                    <div class="dev-key-tap-glow" aria-hidden="true">
+                                        <span class="tap-dot"></span>
+                                        <span class="tap-ring"></span>
+                                    </div>
+                                    <img src="images/dev-hero-hand.png" alt="" class="dev-character-hand"
+                                        loading="eager" decoding="async" draggable="false">
+                                </div>
+                                <div class="dev-keystroke-stream" aria-hidden="true">
+                                    <span class="type-token tk1">&lt;/&gt;</span>
+                                    <span class="type-token tk2">{ }</span>
+                                    <span class="type-token tk3">;</span>
+                                    <span class="type-token tk4">●</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Sweeping Front Neon Energy Orbit Ring (In Front of Crossed Legs) -->
+                        <svg class="dev-orbit-svg is-front" viewBox="0 0 240 240" fill="none">
+                            <defs>
+                                <linearGradient id="orbitFrontGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#ff2e63" stop-opacity="0.1" />
+                                    <stop offset="50%" stop-color="#ff3d7f" stop-opacity="0.95" />
+                                    <stop offset="100%" stop-color="#f472b6" stop-opacity="0.15" />
+                                </linearGradient>
+                            </defs>
+                            <path d="M22 148 C26 178, 70 198, 120 198 C170 198, 214 178, 218 148"
+                                stroke="url(#orbitFrontGrad)" stroke-width="2.4" stroke-linecap="round" />
+                            <path class="orbit-energy-pulse"
+                                d="M22 148 C26 178, 70 198, 120 198 C170 198, 214 178, 218 148" stroke="#ffffff"
+                                stroke-width="2.2" stroke-linecap="round" stroke-dasharray="28 190" />
+                        </svg>
+
+                        <!-- Left Floating Tilted IDE Hologram Screen -->
+                        <div class="holo-card holo-left">
+                            <div class="holo-dots"><span></span><span></span><span></span></div>
+                            <div class="holo-lines">
+                                <span class="holo-bar hb1"></span>
+                                <span class="holo-bar hb2"></span>
+                                <span class="holo-bar hb3"></span>
+                                <div class="holo-line-caret">
+                                    <span class="holo-bar hb4"></span>
+                                    <span class="holo-cursor"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mid-Right Floating Terminal Hologram Screen -->
+                        <div class="holo-card holo-mid-right">
+                            <div class="holo-dots"><span></span><span></span><span></span></div>
+                            <div class="holo-lines">
+                                <span class="holo-bar hb2"></span>
+                                <span class="holo-bar hb1"></span>
+                                <div class="holo-line-caret">
+                                    <span class="holo-bar hb4"></span>
+                                    <span class="holo-cursor"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Front Isometric Floating Cubes & Tiny Sparks -->
+                        <svg class="dev-cube dc3" viewBox="0 0 32 32" fill="none">
+                            <polygon points="16,4 27,10 16,16 5,10" fill="#fbcfe8" />
+                            <polygon points="5,10 16,16 16,27 5,21" fill="#f472b6" />
+                            <polygon points="16,16 27,10 27,21 16,27" fill="#ec4899" />
+                        </svg>
+                        <svg class="dev-cube dc4" viewBox="0 0 32 32" fill="none">
+                            <polygon points="16,4 27,10 16,16 5,10" fill="#701a75" />
+                            <polygon points="5,10 16,16 16,27 5,21" fill="#2e1065" />
+                            <polygon points="16,16 27,10 27,21 16,27" fill="#4c1d95" />
+                        </svg>
+
+                        <span class="dev-spark ds1"></span>
+                        <span class="dev-spark ds2"></span>
+                        <span class="dev-spark ds3"></span>
+                        <span class="dev-spark ds4"></span>
                     </div>
                 </aside>
             </div>
@@ -1976,102 +2100,102 @@
             heroRafId = requestAnimationFrame(animate);
         })();
 
-            // Smooth Automatic Cycling of Tech & Language Icons (JS, Node.js, Docker, Python, TypeScript, Flutter, Java, PostgreSQL, etc.)
-            (function () {
-                const slotPools = [
-                    // Slot 0 (Top-Left): React -> TypeScript -> Flutter
-                    [
-                        {
-                            name: "React / React Native",
-                            svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        // Smooth Automatic Cycling of Tech & Language Icons (JS, Node.js, Docker, Python, TypeScript, Flutter, Java, PostgreSQL, etc.)
+        (function () {
+            const slotPools = [
+                // Slot 0 (Top-Left): React -> TypeScript -> Flutter
+                [
+                    {
+                        name: "React / React Native",
+                        svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
                     <circle cx="20" cy="20" r="3.2" fill="#38bdf8"/>
                     <ellipse cx="20" cy="20" rx="15" ry="5.8" stroke="#38bdf8" stroke-width="1.9"/>
                     <ellipse cx="20" cy="20" rx="15" ry="5.8" transform="rotate(60 20 20)" stroke="#38bdf8" stroke-width="1.9"/>
                     <ellipse cx="20" cy="20" rx="15" ry="5.8" transform="rotate(120 20 20)" stroke="#38bdf8" stroke-width="1.9"/>
                 </svg>`
-                        },
-                        {
-                            name: "TypeScript",
-                            svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                    },
+                    {
+                        name: "TypeScript",
+                        svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
                     <rect x="6" y="6" width="28" height="28" rx="6" fill="#3178c6"/>
                     <text x="27" y="29" text-anchor="end" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="13.5" letter-spacing="-0.5">TS</text>
                 </svg>`
-                        },
-                        {
-                            name: "Flutter",
-                            svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                    },
+                    {
+                        name: "Flutter",
+                        svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
                     <path d="M22.5 5 L9 18.5 L13.2 22.7 L30.8 5 Z" fill="#38bdf8"/>
                     <path d="M22.5 18.2 L15.4 25.3 L22.5 32.5 H30.8 L23.6 25.3 L30.8 18.2 Z" fill="#0284c7"/>
                     <path d="M15.4 25.3 L19.6 29.5 L23.6 25.3 L19.6 21.1 Z" fill="#7dd3fc"/>
                 </svg>`
-                        }
-                    ],
-                    // Slot 1 (Top-Right): Node.js -> JavaScript -> Python
-                    [
-                        {
-                            name: "Node.js",
-                            svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                    }
+                ],
+                // Slot 1 (Top-Right): Node.js -> JavaScript -> Python
+                [
+                    {
+                        name: "Node.js",
+                        svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
                     <path d="M20 4.5 L33.5 12.25 V27.75 L20 35.5 L6.5 27.75 V12.25 Z" stroke="#5fa04e" stroke-width="2.2" fill="#5fa04e" fill-opacity="0.12"/>
                     <text x="20" y="23.5" text-anchor="middle" fill="#4f9440" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="9.5">Node</text>
                 </svg>`
-                        },
-                        {
-                            name: "JavaScript",
-                            svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                    },
+                    {
+                        name: "JavaScript",
+                        svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
                     <rect x="6" y="6" width="28" height="28" rx="6" fill="#facc15"/>
                     <text x="27.5" y="29" text-anchor="end" fill="#111827" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="14" letter-spacing="-0.5">JS</text>
                 </svg>`
-                        },
-                        {
-                            name: "Python",
-                            svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                    },
+                    {
+                        name: "Python",
+                        svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
                     <path d="M19.8 6 C14.5 6, 15 8.5, 15 11.4 V14.5 H20.5 V15.8 H12.4 C9.4 15.8, 7.5 17.7, 7.5 20.8 C7.5 23.9, 9.2 25.6, 12.2 25.6 H14.4 V22.4 C14.4 19.6, 16.6 17.5, 19.6 17.5 H25.2 C27.2 17.5, 28.8 15.9, 28.8 13.9 V9.8 C28.8 7.4, 26.2 6, 19.8 6 Z" fill="#3776ab"/>
                     <path d="M20.2 34 C25.5 34, 25 31.5, 25 28.6 V25.5 H19.5 V24.2 H27.6 C30.6 24.2, 32.5 22.3, 32.5 19.2 C32.5 16.1, 30.8 14.4, 27.8 14.4 H25.6 V17.6 C25.6 20.4, 23.4 22.5, 20.4 22.5 H14.8 C12.8 22.5, 11.2 24.1, 11.2 26.1 V30.2 C11.2 32.6, 13.8 34, 20.2 34 Z" fill="#ffd343"/>
                     <circle cx="17.5" cy="10.2" r="1.4" fill="#ffffff"/>
                     <circle cx="22.5" cy="29.8" r="1.4" fill="#ffffff"/>
                 </svg>`
-                        }
-                    ],
-                    // Slot 2 (Bottom-Left): MongoDB -> PostgreSQL -> Java
-                    [
-                        {
-                            name: "MongoDB",
-                            svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                    }
+                ],
+                // Slot 2 (Bottom-Left): MongoDB -> PostgreSQL -> Java
+                [
+                    {
+                        name: "MongoDB",
+                        svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
                     <path d="M20 5 C20 5, 29 14.5, 28 24.5 C27.2 31.2, 21.5 34.2, 20 35 C18.5 34.2, 12.8 31.2, 12 24.5 C11 14.5, 20 5, 20 5 Z" fill="#47a248"/>
                     <path d="M20 9 V35.5" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/>
                     <path d="M20 5 C20 5, 29 14.5, 28 24.5 C27.2 31.2, 21.5 34.2, 20 35 Z" fill="#58b957" opacity="0.5"/>
                 </svg>`
-                        },
-                        {
-                            name: "PostgreSQL / SQL",
-                            svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                    },
+                    {
+                        name: "PostgreSQL / SQL",
+                        svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
                     <ellipse cx="20" cy="11" rx="11" ry="4.5" fill="#3b82f6"/>
                     <path d="M9 11 V20 C9 22.5, 13.9 24.5, 20 24.5 C26.1 24.5, 31 22.5, 31 20 V11" stroke="#3b82f6" stroke-width="2.2" fill="#3b82f6" fill-opacity="0.18"/>
                     <path d="M9 20 V29 C9 31.5, 13.9 33.5, 20 33.5 C26.1 33.5, 31 31.5, 31 29 V20" stroke="#2563eb" stroke-width="2.2" fill="#2563eb" fill-opacity="0.22"/>
                 </svg>`
-                        },
-                        {
-                            name: "Java",
-                            svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                    },
+                    {
+                        name: "Java",
+                        svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
                     <path d="M12 21 H26 C26 27.5, 23 30.5, 19 30.5 C15 30.5, 12 27.5, 12 21 Z" fill="#f97316"/>
                     <path d="M26 22.5 H28.5 C30 22.5, 31 23.6, 31 25 C31 26.4, 30 27.5, 28.5 27.5 H25.8" stroke="#f97316" stroke-width="2.2" stroke-linecap="round"/>
                     <path d="M10 33.5 H28" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
                     <path d="M16 17 Q14.5 13.5 17 10.5 M20.5 17 Q19 13.5 21.5 10.5 M24.5 17 Q23.5 14 25 11.5" stroke="#ea580c" stroke-width="1.8" stroke-linecap="round"/>
                 </svg>`
-                        }
-                    ],
-                    // Slot 3 (Bottom-Right): Tailwind CSS -> Docker -> Kubernetes
-                    [
-                        {
-                            name: "Tailwind CSS",
-                            svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                    }
+                ],
+                // Slot 3 (Bottom-Right): Tailwind CSS -> Docker -> Kubernetes
+                [
+                    {
+                        name: "Tailwind CSS",
+                        svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
                     <path d="M12.5 16.8 C14 12.6, 17 10.8, 21.2 11.4 C24 11.8, 25.5 13.7, 27.2 15.2 C28.5 16.3, 30 16.5, 31.8 14.8 C30.4 19, 27.5 20.8, 23.2 20.2 C20.4 19.8, 18.9 17.9, 17.2 16.4 C15.9 15.3, 14.4 15.1, 12.5 16.8 Z" fill="#38bdf8"/>
                     <path d="M8.2 24.8 C9.7 20.6, 12.7 18.8, 16.9 19.4 C19.7 19.8, 21.2 21.7, 22.9 23.2 C24.2 24.3, 25.7 24.5, 27.5 22.8 C26.1 27, 23.2 28.8, 18.9 28.2 C16.1 27.8, 14.6 25.9, 12.9 24.4 C11.6 23.3, 10.1 23.1, 8.2 24.8 Z" fill="#38bdf8"/>
                 </svg>`
-                        },
-                        {
-                            name: "Docker",
-                            svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                    },
+                    {
+                        name: "Docker",
+                        svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
                     <rect x="11" y="16" width="4.2" height="3.8" rx="0.8" fill="#0db7ed"/>
                     <rect x="16" y="16" width="4.2" height="3.8" rx="0.8" fill="#0db7ed"/>
                     <rect x="21" y="16" width="4.2" height="3.8" rx="0.8" fill="#0db7ed"/>
@@ -2081,313 +2205,294 @@
                     <path d="M6.5 21.2 H28 C29.5 18.8, 32 18.2, 34 19.6 C33.8 22.5, 31.8 24, 29.8 24.2 C28.2 29.5, 23.5 32.5, 17 32.5 C10 32.5, 6.2 27.8, 6.5 21.2 Z" fill="#2496ed"/>
                     <circle cx="12.5" cy="25.5" r="1.1" fill="#ffffff"/>
                 </svg>`
-                        },
-                        {
-                            name: "Kubernetes",
-                            svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                    },
+                    {
+                        name: "Kubernetes",
+                        svg: `<svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
                     <path d="M20 5 L32 10.5 L35 23 L27 33 H13 L5 23 L8 10.5 Z" fill="#326ce5"/>
                     <circle cx="20" cy="20" r="5" stroke="#ffffff" stroke-width="2"/>
                     <path d="M20 9 V15 M20 25 V31 M10.5 14.5 L15.5 17.5 M24.5 22.5 L29.5 25.5 M29.5 14.5 L24.5 17.5 M15.5 22.5 L10.5 25.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
                 </svg>`
-                        }
-                    ]
-                ];
+                    }
+                ]
+            ];
 
-                const cards = Array.from(document.querySelectorAll(".tech-card"));
-                const indices = cards.map(() => 0);
+            const cards = Array.from(document.querySelectorAll(".tech-card"));
+            const indices = cards.map(() => 0);
 
-                function swapSlot(slotIdx) {
-                    const card = cards[slotIdx];
-                    if (!card) return;
-                    const inner = card.querySelector(".tech-card-inner");
-                    const pool = slotPools[slotIdx];
-                    if (!inner || !pool || pool.length < 2) return;
+            function swapSlot(slotIdx) {
+                const card = cards[slotIdx];
+                if (!card) return;
+                const inner = card.querySelector(".tech-card-inner");
+                const pool = slotPools[slotIdx];
+                if (!inner || !pool || pool.length < 2) return;
 
-                    indices[slotIdx] = (indices[slotIdx] + 1) % pool.length;
-                    const nextItem = pool[indices[slotIdx]];
+                indices[slotIdx] = (indices[slotIdx] + 1) % pool.length;
+                const nextItem = pool[indices[slotIdx]];
 
-                    // Smooth morph-out
+                // Smooth morph-out
+                inner.classList.remove("is-entering");
+                inner.classList.add("is-leaving");
+                card.classList.add("is-swapping");
+
+                setTimeout(() => {
+                    inner.innerHTML = nextItem.svg;
+                    card.setAttribute("title", nextItem.name);
+
+                    inner.classList.remove("is-leaving");
+                    inner.classList.add("is-entering");
+                    void inner.offsetWidth;
                     inner.classList.remove("is-entering");
-                    inner.classList.add("is-leaving");
-                    card.classList.add("is-swapping");
 
                     setTimeout(() => {
-                        inner.innerHTML = nextItem.svg;
-                        card.setAttribute("title", nextItem.name);
+                        card.classList.remove("is-swapping");
+                    }, 420);
+                }, 260);
+            }
 
-                        inner.classList.remove("is-leaving");
-                        inner.classList.add("is-entering");
-                        void inner.offsetWidth;
-                        inner.classList.remove("is-entering");
+            // Staggered automatic cycling so icons smoothly morph one after another!
+            cards.forEach((_, idx) => {
+                const initialWait = 2300 + idx * 1050;
+                setTimeout(() => {
+                    swapSlot(idx);
+                    setInterval(() => swapSlot(idx), 4600);
+                }, initialWait);
+            });
+        })();
 
-                        setTimeout(() => {
-                            card.classList.remove("is-swapping");
-                        }, 420);
-                    }, 260);
-                }
+        // Sticky Curtain Parallax: Hero stays live & pinned while #about glides smoothly up over it
+        (function () {
+            const heroSection = document.getElementById("heroSection");
+            const heroBwBg = document.querySelector(".hero-bw-bg");
+            const cardFillBw = document.querySelector(".card-fill-bw");
+            const aboutSection = document.getElementById("about");
+            const progressBar = document.getElementById("scrollProgressBar");
+            const els = document.querySelectorAll(".scroll-reveal");
+            const homeLink = document.querySelector('.nav-links a[href="#"]');
+            const aboutLink = document.querySelector('.nav-links a[href="#about"]');
+            const scrollCue = document.getElementById("scrollCue");
 
-                // Staggered automatic cycling so icons smoothly morph one after another!
-                cards.forEach((_, idx) => {
-                    const initialWait = 2300 + idx * 1050;
-                    setTimeout(() => {
-                        swapSlot(idx);
-                        setInterval(() => swapSlot(idx), 4600);
-                    }, initialWait);
-                });
-            })();
+            let cachedVh = window.innerHeight || document.documentElement.clientHeight;
+            let cachedMaxScroll = Math.max(1, document.documentElement.scrollHeight - cachedVh);
+            let cachedAboutTop = aboutSection ? aboutSection.offsetTop : 0;
+            let cachedAboutTarget = 0;
+            let lastInAbout = null;
+            let cueIsReset = true;
+            let hasRevealedAny = false;
+            let allRevealed = false;
+            let isHeroDeblue = false;
+            let lastBlueStr = "";
+            let lastScrubActive = false;
+            const journeyCard = document.querySelector("#about .journey-card");
+            let cachedJourneyTriggerY = 0;
+            let journeyTriggered = false;
 
-            // Sticky Curtain Parallax: Hero stays live & pinned while #about glides smoothly up over it
-            (function () {
-                const heroSection = document.getElementById("heroSection");
-                const heroBwBg = document.querySelector(".hero-bw-bg");
-                const cardFillBw = document.querySelector(".card-fill-bw");
-                const aboutSection = document.getElementById("about");
-                const progressBar = document.getElementById("scrollProgressBar");
-                const els = document.querySelectorAll(".scroll-reveal");
-                const homeLink = document.querySelector('.nav-links a[href="#"]');
-                const aboutLink = document.querySelector('.nav-links a[href="#about"]');
-                const scrollCue = document.getElementById("scrollCue");
-
-                let cachedVh = window.innerHeight || document.documentElement.clientHeight;
-                let cachedMaxScroll = Math.max(1, document.documentElement.scrollHeight - cachedVh);
-                let cachedAboutTop = aboutSection ? aboutSection.offsetTop : 0;
-                let cachedAboutTarget = 0;
-                let lastInAbout = null;
-                let cueIsReset = true;
-                let hasRevealedAny = false;
-                let allRevealed = false;
-                let isHeroDeblue = false;
-                let lastBlueStr = "";
-                let lastScrubActive = false;
-
-                function recalcLayoutMetrics() {
-                    cachedVh = window.innerHeight || document.documentElement.clientHeight;
-                    cachedMaxScroll = Math.max(1, document.documentElement.scrollHeight - cachedVh);
-                    cachedAboutTop = aboutSection ? aboutSection.offsetTop : 0;
-                    if (aboutSection) {
-                        const overflow = Math.max(0, aboutSection.offsetHeight - cachedVh);
-                        cachedAboutTarget = cachedAboutTop + Math.min(72, Math.round(overflow * 0.42));
+            function recalcLayoutMetrics() {
+                cachedVh = window.innerHeight || document.documentElement.clientHeight;
+                cachedMaxScroll = Math.max(1, document.documentElement.scrollHeight - cachedVh);
+                cachedAboutTop = aboutSection ? aboutSection.offsetTop : 0;
+                if (aboutSection) {
+                    const overflow = Math.max(0, aboutSection.offsetHeight - cachedVh);
+                    cachedAboutTarget = cachedAboutTop + Math.min(72, Math.round(overflow * 0.42));
+                    if (journeyCard) {
+                        const journeyScreenTop = cachedAboutTop + journeyCard.offsetTop;
+                        const aboutStartY = cachedAboutTop > 120 ? cachedAboutTop - 220 : 0;
+                        cachedJourneyTriggerY = Math.max(aboutStartY, journeyScreenTop - cachedVh + 110);
                     }
                 }
+            }
+            recalcLayoutMetrics();
+
+            // 1. Frame-accurate rAF Smooth Scroll (cancels cleanly on manual input)
+            let scrollAnimRaf = 0;
+
+            function cancelSmoothScroll() {
+                if (scrollAnimRaf) {
+                    cancelAnimationFrame(scrollAnimRaf);
+                    scrollAnimRaf = 0;
+                    document.documentElement.style.scrollBehavior = "";
+                }
+            }
+
+            window.addEventListener("wheel", cancelSmoothScroll, { passive: true });
+            window.addEventListener("touchstart", cancelSmoothScroll, { passive: true });
+
+            function smoothScrollTo(targetY, durationMs) {
+                cancelSmoothScroll();
                 recalcLayoutMetrics();
+                const clampedTarget = Math.min(cachedMaxScroll, Math.max(0, targetY));
+                const startY = window.scrollY;
+                const delta = clampedTarget - startY;
 
-                // 1. Frame-accurate rAF Smooth Scroll (cancels cleanly on manual input)
-                let scrollAnimRaf = 0;
+                if (Math.abs(delta) < 2) {
+                    flushScrollFrame();
+                    return;
+                }
 
-                function cancelSmoothScroll() {
-                    if (scrollAnimRaf) {
-                        cancelAnimationFrame(scrollAnimRaf);
+                let startTime = null;
+                document.documentElement.style.scrollBehavior = "auto";
+
+                function step(now) {
+                    if (startTime === null) startTime = now;
+                    const elapsed = Math.max(0, now - startTime);
+                    const t = Math.min(1, elapsed / durationMs);
+                    const eased = -(Math.cos(Math.PI * t) - 1) / 2;
+
+                    window.scrollTo(0, startY + delta * eased);
+
+                    if (t < 1) {
+                        scrollAnimRaf = requestAnimationFrame(step);
+                    } else {
                         scrollAnimRaf = 0;
                         document.documentElement.style.scrollBehavior = "";
-                    }
-                }
-
-                window.addEventListener("wheel", cancelSmoothScroll, { passive: true });
-                window.addEventListener("touchstart", cancelSmoothScroll, { passive: true });
-
-                function smoothScrollTo(targetY, durationMs) {
-                    cancelSmoothScroll();
-                    recalcLayoutMetrics();
-                    const clampedTarget = Math.min(cachedMaxScroll, Math.max(0, targetY));
-                    const startY = window.scrollY;
-                    const delta = clampedTarget - startY;
-
-                    if (Math.abs(delta) < 2) {
                         flushScrollFrame();
-                        return;
+                        revealVisibleElements();
                     }
+                }
 
-                    let startTime = null;
-                    document.documentElement.style.scrollBehavior = "auto";
+                scrollAnimRaf = requestAnimationFrame(step);
+            }
 
-                    function step(now) {
-                        if (startTime === null) startTime = now;
-                        const elapsed = Math.max(0, now - startTime);
-                        const t = Math.min(1, elapsed / durationMs);
-                        const eased = -(Math.cos(Math.PI * t) - 1) / 2;
+            const kpiCards = Array.from(document.querySelectorAll("#about .kpi-card"));
+            const aboutPhotoEl = document.querySelector(".about-user-photo");
+            if (aboutPhotoEl && aboutPhotoEl.decode) {
+                aboutPhotoEl.decode().catch(() => { });
+            }
+            let aboutCountersStarted = false;
+            let aboutCounterTimers = [];
 
-                        window.scrollTo(0, startY + delta * eased);
+            function clearAboutTimers() {
+                aboutCounterTimers.forEach((t) => clearTimeout(t));
+                aboutCounterTimers = [];
+            }
 
-                        if (t < 1) {
-                            scrollAnimRaf = requestAnimationFrame(step);
-                        } else {
-                            scrollAnimRaf = 0;
-                            document.documentElement.style.scrollBehavior = "";
-                            flushScrollFrame();
-                            revealVisibleElements();
+            function triggerKpiFinish(card, valEl) {
+                valEl.classList.remove("stat-shake");
+                void valEl.offsetWidth;
+                valEl.classList.add("stat-shake");
+                const icon = card.querySelector(".kpi-icon");
+                if (icon) {
+                    icon.classList.remove("stat-icon-pop");
+                    void icon.offsetWidth;
+                    icon.classList.add("stat-icon-pop");
+                }
+            }
+
+            function setKpiDisplay(valEl, count) {
+                if (valEl.dataset.star === "true") {
+                    valEl.innerHTML = `${count}<span class="kpi-star">★</span>`;
+                } else {
+                    valEl.textContent = `${count}${valEl.dataset.suffix || ""}`;
+                }
+            }
+
+            function startAboutCounters() {
+                if (aboutCountersStarted || !kpiCards.length) return;
+                aboutCountersStarted = true;
+                clearAboutTimers();
+
+                kpiCards.forEach((card) => {
+                    const valEl = card.querySelector(".kpi-val");
+                    if (!valEl) return;
+                    const target = parseInt(valEl.dataset.target || "0", 10);
+                    const split = parseInt(valEl.dataset.split || "0", 10);
+                    const mode = valEl.dataset.mode || "normal";
+                    let current = 0;
+                    setKpiDisplay(valEl, 0);
+
+                    if (mode === "split" && split > 0) {
+                        function stepSplit() {
+                            current++;
+                            setKpiDisplay(valEl, current);
+                            if (current >= target) {
+                                triggerKpiFinish(card, valEl);
+                                return;
+                            }
+                            const delay = current < split ? 68 : 155 + (current - split) * 45;
+                            aboutCounterTimers.push(setTimeout(stepSplit, delay));
                         }
-                    }
-
-                    scrollAnimRaf = requestAnimationFrame(step);
-                }
-
-                const kpiCards = Array.from(document.querySelectorAll("#about .kpi-card"));
-                const aboutPhotoEl = document.querySelector(".about-user-photo");
-                if (aboutPhotoEl && aboutPhotoEl.decode) {
-                    aboutPhotoEl.decode().catch(() => {});
-                }
-                let aboutCountersStarted = false;
-                let aboutCounterTimers = [];
-
-                function clearAboutTimers() {
-                    aboutCounterTimers.forEach((t) => clearTimeout(t));
-                    aboutCounterTimers = [];
-                }
-
-                function triggerKpiFinish(card, valEl) {
-                    valEl.classList.remove("stat-shake");
-                    void valEl.offsetWidth;
-                    valEl.classList.add("stat-shake");
-                    const icon = card.querySelector(".kpi-icon");
-                    if (icon) {
-                        icon.classList.remove("stat-icon-pop");
-                        void icon.offsetWidth;
-                        icon.classList.add("stat-icon-pop");
-                    }
-                }
-
-                function setKpiDisplay(valEl, count) {
-                    if (valEl.dataset.star === "true") {
-                        valEl.innerHTML = `${count}<span class="kpi-star">★</span>`;
+                        aboutCounterTimers.push(setTimeout(stepSplit, 40));
                     } else {
-                        valEl.textContent = `${count}${valEl.dataset.suffix || ""}`;
-                    }
-                }
-
-                function startAboutCounters() {
-                    if (aboutCountersStarted || !kpiCards.length) return;
-                    aboutCountersStarted = true;
-                    clearAboutTimers();
-
-                    kpiCards.forEach((card) => {
-                        const valEl = card.querySelector(".kpi-val");
-                        if (!valEl) return;
-                        const target = parseInt(valEl.dataset.target || "0", 10);
-                        const split = parseInt(valEl.dataset.split || "0", 10);
-                        const mode = valEl.dataset.mode || "normal";
-                        let current = 0;
-                        setKpiDisplay(valEl, 0);
-
-                        if (mode === "split" && split > 0) {
-                            function stepSplit() {
-                                current++;
-                                setKpiDisplay(valEl, current);
-                                if (current >= target) {
-                                    triggerKpiFinish(card, valEl);
-                                    return;
-                                }
-                                const delay = current < split ? 68 : 155 + (current - split) * 45;
-                                aboutCounterTimers.push(setTimeout(stepSplit, delay));
+                        const stepSize = target > 20 ? 10 : 1;
+                        const interval = target > 20 ? 45 : (target <= 4 ? 150 : 115);
+                        function stepNormal() {
+                            current = Math.min(target, current + stepSize);
+                            setKpiDisplay(valEl, current);
+                            if (current >= target) {
+                                triggerKpiFinish(card, valEl);
+                                return;
                             }
-                            aboutCounterTimers.push(setTimeout(stepSplit, 40));
-                        } else {
-                            const stepSize = target > 20 ? 10 : 1;
-                            const interval = target > 20 ? 45 : (target <= 4 ? 150 : 115);
-                            function stepNormal() {
-                                current = Math.min(target, current + stepSize);
-                                setKpiDisplay(valEl, current);
-                                if (current >= target) {
-                                    triggerKpiFinish(card, valEl);
-                                    return;
-                                }
-                                aboutCounterTimers.push(setTimeout(stepNormal, interval));
-                            }
-                            aboutCounterTimers.push(setTimeout(stepNormal, 50));
+                            aboutCounterTimers.push(setTimeout(stepNormal, interval));
                         }
-                    });
+                        aboutCounterTimers.push(setTimeout(stepNormal, 50));
+                    }
+                });
+            }
+
+            function resetAboutCounters() {
+                if (!aboutCountersStarted) return;
+                aboutCountersStarted = false;
+                clearAboutTimers();
+                kpiCards.forEach((card) => {
+                    const valEl = card.querySelector(".kpi-val");
+                    if (!valEl) return;
+                    valEl.classList.remove("stat-shake");
+                    const icon = card.querySelector(".kpi-icon");
+                    if (icon) icon.classList.remove("stat-icon-pop");
+                    setKpiDisplay(valEl, parseInt(valEl.dataset.target || "0", 10));
+                });
+            }
+
+            function revealVisibleElements() {
+                const scrollY = window.scrollY;
+                if (cachedAboutTop > 120 && scrollY <= 16) {
+                    resetAboutCounters();
+                    return;
+                }
+                if (!allRevealed) {
+                    els.forEach((el) => el.classList.add("is-visible"));
+                    hasRevealedAny = true;
+                    allRevealed = true;
+                }
+                startAboutCounters();
+            }
+
+            // 2. Coalesced single-rAF scroll updater (zero layout thrash, zero body recalc, compositor-first)
+            let scrollTicking = false;
+
+            function flushScrollFrame() {
+                scrollTicking = false;
+                window.__scrollingUntil = performance.now() + 140;
+                const scrollY = window.scrollY;
+                const totalProg = Math.min(1, Math.max(0, scrollY / cachedMaxScroll));
+                if (progressBar) {
+                    progressBar.style.transform = `scaleX(${totalProg.toFixed(4)})`;
                 }
 
-                function resetAboutCounters() {
-                    if (!aboutCountersStarted) return;
-                    aboutCountersStarted = false;
-                    clearAboutTimers();
-                    kpiCards.forEach((card) => {
-                        const valEl = card.querySelector(".kpi-val");
-                        if (!valEl) return;
-                        valEl.classList.remove("stat-shake");
-                        const icon = card.querySelector(".kpi-icon");
-                        if (icon) icon.classList.remove("stat-icon-pop");
-                        setKpiDisplay(valEl, parseInt(valEl.dataset.target || "0", 10));
-                    });
-                }
-
-                function revealVisibleElements() {
-                    const scrollY = window.scrollY;
-                    if (cachedAboutTop > 120 && scrollY <= 16) {
-                        resetAboutCounters();
-                        return;
-                    }
-                    if (!allRevealed) {
-                        els.forEach((el) => el.classList.add("is-visible"));
-                        hasRevealedAny = true;
-                        allRevealed = true;
-                    }
-                    startAboutCounters();
-                }
-
-                // 2. Coalesced single-rAF scroll updater (zero layout thrash, zero body recalc, compositor-first)
-                let scrollTicking = false;
-
-                function flushScrollFrame() {
-                    scrollTicking = false;
-                    window.__scrollingUntil = performance.now() + 140;
-                    const scrollY = window.scrollY;
-                    const totalProg = Math.min(1, Math.max(0, scrollY / cachedMaxScroll));
-                    if (progressBar) {
-                        progressBar.style.transform = `scaleX(${totalProg.toFixed(4)})`;
+                if (aboutSection) {
+                    const hasHeroAbove = cachedAboutTop > 120;
+                    const inAbout = hasHeroAbove ? scrollY >= cachedAboutTop - 240 : true;
+                    if (lastInAbout !== inAbout && homeLink && aboutLink) {
+                        lastInAbout = inAbout;
+                        homeLink.classList.toggle("active", !inAbout);
+                        aboutLink.classList.toggle("active", inAbout);
                     }
 
-                    if (aboutSection) {
-                        const hasHeroAbove = cachedAboutTop > 120;
-                        const inAbout = hasHeroAbove ? scrollY >= cachedAboutTop - 240 : true;
-                        if (lastInAbout !== inAbout && homeLink && aboutLink) {
-                            lastInAbout = inAbout;
-                            homeLink.classList.toggle("active", !inAbout);
-                            aboutLink.classList.toggle("active", inAbout);
+                    if (!journeyTriggered && journeyCard && (!hasHeroAbove || scrollY >= cachedJourneyTriggerY)) {
+                        journeyTriggered = true;
+                        journeyCard.classList.add("is-animated");
+                    }
+
+                    // Proportional Hero blue-removal scoped strictly to #heroSection while keeping Crimson Noir #about intact
+                    if (window.__manualTheme === "light" && hasHeroAbove) {
+                        if (scrollY <= Math.min(80, cachedAboutTop * 0.16)) {
+                            window.__suppressAutoBw = false;
                         }
 
-                        // Proportional Hero blue-removal scoped strictly to #heroSection while keeping Crimson Noir #about intact
-                        if (window.__manualTheme === "light" && hasHeroAbove) {
-                            if (scrollY <= Math.min(80, cachedAboutTop * 0.16)) {
-                                window.__suppressAutoBw = false;
-                            }
+                        const deblueSpan = Math.max(180, cachedAboutTop * 0.85);
+                        const scrollFrac = Math.min(1, Math.max(0, scrollY / deblueSpan));
 
-                            const deblueSpan = Math.max(180, cachedAboutTop * 0.85);
-                            const scrollFrac = Math.min(1, Math.max(0, scrollY / deblueSpan));
-
-                            if (scrollY <= 2) {
-                                if (lastScrubActive) {
-                                    document.body.classList.remove("is-scroll-scrubbing");
-                                    lastScrubActive = false;
-                                }
-                                if (lastBlueStr !== "") {
-                                    lastBlueStr = "";
-                                    if (heroBwBg) heroBwBg.style.opacity = "";
-                                    if (cardFillBw) cardFillBw.style.opacity = "";
-                                }
-                            } else {
-                                if (!lastScrubActive) {
-                                    document.body.classList.add("is-scroll-scrubbing");
-                                    lastScrubActive = true;
-                                }
-                                const opStr = scrollFrac.toFixed(3);
-                                if (opStr !== lastBlueStr) {
-                                    lastBlueStr = opStr;
-                                    if (heroBwBg) heroBwBg.style.opacity = opStr;
-                                    if (cardFillBw) cardFillBw.style.opacity = opStr;
-                                }
-                            }
-
-                            const deblueNext = isHeroDeblue ? (scrollFrac > 0.14) : (scrollFrac >= 0.24);
-                            if (deblueNext !== isHeroDeblue && heroSection) {
-                                isHeroDeblue = deblueNext;
-                                heroSection.classList.toggle("hero-deblue", deblueNext);
-                            }
-                        } else {
-                            if (isHeroDeblue && heroSection) {
-                                isHeroDeblue = false;
-                                heroSection.classList.remove("hero-deblue");
-                            }
+                        if (scrollY <= 2) {
                             if (lastScrubActive) {
                                 document.body.classList.remove("is-scroll-scrubbing");
                                 lastScrubActive = false;
@@ -2397,159 +2502,390 @@
                                 if (heroBwBg) heroBwBg.style.opacity = "";
                                 if (cardFillBw) cardFillBw.style.opacity = "";
                             }
-                        }
-
-                        // Pause off-screen Hero rAF & animations as soon as #about curtain covers viewport
-                        if (hasHeroAbove) {
-                            const heroCovered = scrollY >= cachedAboutTop + 16;
-                            if (typeof window.__setHeroActive === "function") {
-                                window.__setHeroActive(!heroCovered);
-                            }
-                        }
-
-                        if (hasHeroAbove && scrollCue) {
-                            if (scrollY <= 4) {
-                                if (!cueIsReset) {
-                                    scrollCue.style.opacity = "";
-                                    scrollCue.style.transform = "";
-                                    scrollCue.style.pointerEvents = "";
-                                    cueIsReset = true;
-                                }
-                            } else if (!cueIsReset || scrollY < 180) {
-                                cueIsReset = false;
-                                const cueFade = Math.min(1, scrollY / 150);
-                                scrollCue.style.opacity = (1 - cueFade).toFixed(3);
-                                scrollCue.style.transform = `translate3d(0, ${(cueFade * 10).toFixed(1)}px, 0)`;
-                                scrollCue.style.pointerEvents = cueFade > 0.85 ? "none" : "";
-                            }
-                        }
-
-                        // Keep About animations pre-warmed as soon as scroll starts and count KPIs right away
-                        if (hasHeroAbove) {
-                            document.body.classList.toggle("about-inview", scrollY >= 8);
                         } else {
-                            document.body.classList.add("about-inview");
-                        }
-                        if (!hasHeroAbove || scrollY >= 24) {
-                            startAboutCounters();
-                        } else if (scrollY <= 12) {
-                            resetAboutCounters();
-                        }
-                    }
-                }
-
-                function onScrollQueued() {
-                    if (!scrollTicking) {
-                        scrollTicking = true;
-                        requestAnimationFrame(flushScrollFrame);
-                    }
-                }
-
-                if ("IntersectionObserver" in window) {
-                    if (aboutSection) {
-                        const aboutVisIo = new IntersectionObserver((entries) => {
-                            const inView = Boolean(entries[0] && entries[0].isIntersecting);
-                            if (inView || window.scrollY >= 8) {
-                                document.body.classList.add("about-inview");
-                                startAboutCounters();
-                            } else if (window.scrollY < 8) {
-                                document.body.classList.remove("about-inview");
-                                resetAboutCounters();
+                            if (!lastScrubActive) {
+                                document.body.classList.add("is-scroll-scrubbing");
+                                lastScrubActive = true;
                             }
-                        }, { threshold: 0, rootMargin: "220px 0px 220px 0px" });
-                        aboutVisIo.observe(aboutSection);
+                            const opStr = scrollFrac.toFixed(3);
+                            if (opStr !== lastBlueStr) {
+                                lastBlueStr = opStr;
+                                if (heroBwBg) heroBwBg.style.opacity = opStr;
+                                if (cardFillBw) cardFillBw.style.opacity = opStr;
+                            }
+                        }
+
+                        const deblueNext = isHeroDeblue ? (scrollFrac > 0.14) : (scrollFrac >= 0.24);
+                        if (deblueNext !== isHeroDeblue && heroSection) {
+                            isHeroDeblue = deblueNext;
+                            heroSection.classList.toggle("hero-deblue", deblueNext);
+                        }
+                    } else {
+                        if (isHeroDeblue && heroSection) {
+                            isHeroDeblue = false;
+                            heroSection.classList.remove("hero-deblue");
+                        }
+                        if (lastScrubActive) {
+                            document.body.classList.remove("is-scroll-scrubbing");
+                            lastScrubActive = false;
+                        }
+                        if (lastBlueStr !== "") {
+                            lastBlueStr = "";
+                            if (heroBwBg) heroBwBg.style.opacity = "";
+                            if (cardFillBw) cardFillBw.style.opacity = "";
+                        }
                     }
-                } else {
-                    document.body.classList.add("about-inview");
-                    startAboutCounters();
+
+                    // Pause off-screen Hero rAF & animations as soon as #about curtain covers viewport
+                    if (hasHeroAbove) {
+                        const heroCovered = scrollY >= cachedAboutTop + 16;
+                        if (typeof window.__setHeroActive === "function") {
+                            window.__setHeroActive(!heroCovered);
+                        }
+                    }
+
+                    if (hasHeroAbove && scrollCue) {
+                        if (scrollY <= 4) {
+                            if (!cueIsReset) {
+                                scrollCue.style.opacity = "";
+                                scrollCue.style.transform = "";
+                                scrollCue.style.pointerEvents = "";
+                                cueIsReset = true;
+                            }
+                        } else if (!cueIsReset || scrollY < 180) {
+                            cueIsReset = false;
+                            const cueFade = Math.min(1, scrollY / 150);
+                            scrollCue.style.opacity = (1 - cueFade).toFixed(3);
+                            scrollCue.style.transform = `translate3d(0, ${(cueFade * 10).toFixed(1)}px, 0)`;
+                            scrollCue.style.pointerEvents = cueFade > 0.85 ? "none" : "";
+                        }
+                    }
+
+                    // Keep About animations pre-warmed as soon as scroll starts and count KPIs right away
+                    if (hasHeroAbove) {
+                        document.body.classList.toggle("about-inview", scrollY >= 8);
+                    } else {
+                        document.body.classList.add("about-inview");
+                    }
+                    if (!hasHeroAbove || scrollY >= 24) {
+                        startAboutCounters();
+                    } else if (scrollY <= 12) {
+                        resetAboutCounters();
+                    }
                 }
-
-        let resizeTimer = null;
-        window.addEventListener("scroll", onScrollQueued, { passive: true });
-        window.addEventListener("resize", () => {
-            clearTimeout(resizeTimer);
-            resizeTimer = setTimeout(() => {
-                recalcLayoutMetrics();
-                flushScrollFrame();
-                revealVisibleElements();
-            }, 120);
-        }, { passive: true });
-        flushScrollFrame();
-        revealVisibleElements();
-
-        // Silky responsive scroll duration (~850ms down / ~780ms up)
-        [aboutLink, scrollCue].forEach((trigger) => {
-            if (!trigger || !aboutSection) return;
-            trigger.addEventListener("click", (e) => {
-                e.preventDefault();
-                recalcLayoutMetrics();
-                if (trigger === scrollCue) {
-                    scrollCue.classList.add("is-clicked");
-                    setTimeout(() => scrollCue.classList.remove("is-clicked"), 360);
-                }
-                smoothScrollTo(cachedAboutTarget, 860);
-            });
-        });
-
-        if (homeLink) {
-            homeLink.addEventListener("click", (e) => {
-                e.preventDefault();
-                smoothScrollTo(0, 780);
-            });
-        }
-
-        // Interactive Depth Parallax on About Portrait Portal & Photo Layers (zero forced reflow)
-        const aboutPortraitStage = document.getElementById("aboutPortraitStage");
-        const portalLayers = document.getElementById("portraitPortalLayers");
-        const portraitParallax = document.getElementById("aboutPortraitParallax");
-        if (aboutPortraitStage && portalLayers && portraitParallax) {
-            let stageBox = null;
-            let portalRaf = 0;
-            let targetX = 0;
-            let targetY = 0;
-
-            function applyPortalTilt() {
-                portalRaf = 0;
-                portalLayers.style.transform = `translate3d(${(-targetX * 8).toFixed(2)}px, ${(-targetY * 6).toFixed(2)}px, 0)`;
-                portraitParallax.style.transform = `translate3d(${(targetX * 7).toFixed(2)}px, ${(targetY * 5).toFixed(2)}px, 0) rotate(-4.5deg)`;
             }
 
-            aboutPortraitStage.addEventListener("mouseenter", () => {
-                stageBox = aboutPortraitStage.getBoundingClientRect();
-            });
-
-            aboutPortraitStage.addEventListener("mousemove", (e) => {
-                if (!stageBox) stageBox = aboutPortraitStage.getBoundingClientRect();
-                targetX = Math.max(-1, Math.min(1, ((e.clientX - stageBox.left) / stageBox.width - 0.5) * 2));
-                targetY = Math.max(-1, Math.min(1, ((e.clientY - stageBox.top) / stageBox.height - 0.5) * 2));
-                if (!portalRaf) portalRaf = requestAnimationFrame(applyPortalTilt);
-            }, { passive: true });
-
-            aboutPortraitStage.addEventListener("mouseleave", () => {
-                stageBox = null;
-                targetX = 0;
-                targetY = 0;
-                if (!portalRaf) portalRaf = requestAnimationFrame(applyPortalTilt);
-            });
-        }
-
-        // Toggle Full Tech Stack Drawer on "View All" click
-        const viewAllSkillsBtn = document.getElementById("viewAllSkillsBtn");
-        const skillsDrawerPanel = document.getElementById("skillsDrawerPanel");
-        if (viewAllSkillsBtn && skillsDrawerPanel) {
-            viewAllSkillsBtn.addEventListener("click", () => {
-                const open = skillsDrawerPanel.hasAttribute("hidden");
-                if (open) {
-                    skillsDrawerPanel.removeAttribute("hidden");
-                } else {
-                    skillsDrawerPanel.setAttribute("hidden", "");
+            function onScrollQueued() {
+                if (!scrollTicking) {
+                    scrollTicking = true;
+                    requestAnimationFrame(flushScrollFrame);
                 }
-                viewAllSkillsBtn.setAttribute("aria-expanded", String(open));
-                viewAllSkillsBtn.classList.toggle("is-active", open);
+            }
+
+            if ("IntersectionObserver" in window) {
+                if (aboutSection) {
+                    const aboutVisIo = new IntersectionObserver((entries) => {
+                        const inView = Boolean(entries[0] && entries[0].isIntersecting);
+                        if (inView || window.scrollY >= 8) {
+                            document.body.classList.add("about-inview");
+                            startAboutCounters();
+                        } else if (window.scrollY < 8) {
+                            document.body.classList.remove("about-inview");
+                            resetAboutCounters();
+                        }
+                    }, { threshold: 0, rootMargin: "220px 0px 220px 0px" });
+                    aboutVisIo.observe(aboutSection);
+                }
+            } else {
+                document.body.classList.add("about-inview");
+                startAboutCounters();
+            }
+
+            let resizeTimer = null;
+            window.addEventListener("scroll", onScrollQueued, { passive: true });
+            window.addEventListener("load", () => {
                 recalcLayoutMetrics();
+                flushScrollFrame();
             });
-        }
-        }) ();
+            window.addEventListener("resize", () => {
+                clearTimeout(resizeTimer);
+                resizeTimer = setTimeout(() => {
+                    recalcLayoutMetrics();
+                    flushScrollFrame();
+                    revealVisibleElements();
+                }, 120);
+            }, { passive: true });
+            flushScrollFrame();
+            revealVisibleElements();
+
+            // Silky responsive scroll duration (~850ms down / ~780ms up)
+            [aboutLink, scrollCue].forEach((trigger) => {
+                if (!trigger || !aboutSection) return;
+                trigger.addEventListener("click", (e) => {
+                    e.preventDefault();
+                    recalcLayoutMetrics();
+                    if (trigger === scrollCue) {
+                        scrollCue.classList.add("is-clicked");
+                        setTimeout(() => scrollCue.classList.remove("is-clicked"), 360);
+                    }
+                    smoothScrollTo(cachedAboutTarget, 860);
+                });
+            });
+
+            if (homeLink) {
+                homeLink.addEventListener("click", (e) => {
+                    e.preventDefault();
+                    smoothScrollTo(0, 780);
+                });
+            }
+
+            // Interactive Depth Parallax on About Portrait Portal & Photo Layers (zero forced reflow)
+            const aboutPortraitStage = document.getElementById("aboutPortraitStage");
+            const portalLayers = document.getElementById("portraitPortalLayers");
+            const portraitParallax = document.getElementById("aboutPortraitParallax");
+            if (aboutPortraitStage && portalLayers && portraitParallax) {
+                let stageBox = null;
+                let portalRaf = 0;
+                let targetX = 0;
+                let targetY = 0;
+
+                function applyPortalTilt() {
+                    portalRaf = 0;
+                    portalLayers.style.transform = `translate3d(${(-targetX * 8).toFixed(2)}px, ${(-targetY * 6).toFixed(2)}px, 0)`;
+                    portraitParallax.style.transform = `translate3d(${(targetX * 7).toFixed(2)}px, ${(targetY * 5).toFixed(2)}px, 0) rotate(-4.5deg)`;
+                }
+
+                aboutPortraitStage.addEventListener("mouseenter", () => {
+                    stageBox = aboutPortraitStage.getBoundingClientRect();
+                });
+
+                aboutPortraitStage.addEventListener("mousemove", (e) => {
+                    if (!stageBox) stageBox = aboutPortraitStage.getBoundingClientRect();
+                    targetX = Math.max(-1, Math.min(1, ((e.clientX - stageBox.left) / stageBox.width - 0.5) * 2));
+                    targetY = Math.max(-1, Math.min(1, ((e.clientY - stageBox.top) / stageBox.height - 0.5) * 2));
+                    if (!portalRaf) portalRaf = requestAnimationFrame(applyPortalTilt);
+                }, { passive: true });
+
+                aboutPortraitStage.addEventListener("mouseleave", () => {
+                    stageBox = null;
+                    targetX = 0;
+                    targetY = 0;
+                    if (!portalRaf) portalRaf = requestAnimationFrame(applyPortalTilt);
+                });
+            }
+
+            // Toggle Full Tech Stack Drawer on "View All" click
+            const viewAllSkillsBtn = document.getElementById("viewAllSkillsBtn");
+            const skillsDrawerPanel = document.getElementById("skillsDrawerPanel");
+            if (viewAllSkillsBtn && skillsDrawerPanel) {
+                viewAllSkillsBtn.addEventListener("click", () => {
+                    const open = skillsDrawerPanel.hasAttribute("hidden");
+                    if (open) {
+                        skillsDrawerPanel.removeAttribute("hidden");
+                    } else {
+                        skillsDrawerPanel.setAttribute("hidden", "");
+                    }
+                    viewAllSkillsBtn.setAttribute("aria-expanded", String(open));
+                    viewAllSkillsBtn.classList.toggle("is-active", open);
+                    recalcLayoutMetrics();
+                });
+            }
+
+            // Flexible Interactive Drag + 5.5s Auto Slow Smooth Return for Cartoon Developer
+            const devDragActor = document.getElementById("devDragActor");
+            const rightSceneEl = document.querySelector("#about .right-depth-scene");
+            const cartoonStageEl = document.querySelector("#about .dev-cartoon-stage");
+            if (devDragActor && aboutSection) {
+                let dragState = "rest"; // 'rest' | 'dragging' | 'idle_drop' | 'returning'
+                let activePointerId = null;
+                let dragStartX = 0;
+                let dragStartY = 0;
+                let originX = 0;
+                let originY = 0;
+                let posX = 0;
+                let posY = 0;
+                let targetX = 0;
+                let targetY = 0;
+                let velX = 0;
+                let velY = 0;
+                let tilt = 0;
+                let scale = 1;
+                let hoverClock = 0;
+                let hoverOffset = 0;
+                let dragBounds = { minX: -620, maxX: 60, minY: -120, maxY: 220 };
+                let returnTimer = null;
+                let physicsRaf = 0;
+                let lastFrameTime = 0;
+
+                let retStartX = 0;
+                let retStartY = 0;
+                let retStartTilt = 0;
+                let retStartScale = 1;
+                let retProgress = 0;
+                let retDuration = 2.2;
+
+                function clampVal(v, min, max) {
+                    return Math.min(max, Math.max(min, v));
+                }
+
+                function computeSafeBounds() {
+                    const aboutRect = aboutSection.getBoundingClientRect();
+                    const stageRect = (cartoonStageEl || devDragActor).getBoundingClientRect();
+                    dragBounds = {
+                        minX: Math.round(aboutRect.left - stageRect.left + 12),
+                        maxX: Math.round(aboutRect.right - stageRect.right - 8),
+                        minY: Math.round(aboutRect.top - stageRect.top + 8),
+                        maxY: Math.round(aboutRect.bottom - stageRect.bottom - 10)
+                    };
+                }
+
+                function renderActorTransform(x, y, rotDeg, sc) {
+                    devDragActor.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) rotate(${rotDeg.toFixed(2)}deg) scale(${sc.toFixed(3)})`;
+                }
+
+                function beginSlowReturn() {
+                    returnTimer = null;
+                    if (dragState !== "idle_drop") return;
+                    dragState = "returning";
+                    retStartX = posX;
+                    retStartY = posY + hoverOffset;
+                    retStartTilt = tilt;
+                    retStartScale = scale;
+                    retProgress = 0;
+                    const dist = Math.hypot(retStartX, retStartY);
+                    retDuration = clampVal(1.9 + dist * 0.0014, 1.9, 2.8);
+                    lastFrameTime = performance.now();
+                    ensurePhysicsLoop();
+                }
+
+                function scheduleSlowReturn() {
+                    if (returnTimer) clearTimeout(returnTimer);
+                    returnTimer = setTimeout(beginSlowReturn, 5500);
+                }
+
+                function ensurePhysicsLoop() {
+                    if (!physicsRaf) {
+                        lastFrameTime = performance.now();
+                        physicsRaf = requestAnimationFrame(stepPhysics);
+                    }
+                }
+
+                function stepPhysics(now) {
+                    physicsRaf = 0;
+                    const dt = Math.min(0.032, Math.max(0.001, (now - lastFrameTime) / 1000));
+                    lastFrameTime = now;
+
+                    if (dragState === "dragging") {
+                        const prevX = posX;
+                        const follow = 1 - Math.exp(-26 * dt);
+                        posX += (targetX - posX) * follow;
+                        posY += (targetY - posY) * follow;
+                        velX = (posX - prevX) / dt;
+                        const targetTilt = clampVal(velX * 0.014, -13, 13);
+                        tilt += (targetTilt - tilt) * Math.min(1, 14 * dt);
+                        scale += (1.045 - scale) * Math.min(1, 14 * dt);
+                        hoverOffset = 0;
+                        renderActorTransform(posX, posY, tilt, scale);
+                        ensurePhysicsLoop();
+                    } else if (dragState === "idle_drop") {
+                        const damp = Math.exp(-6.5 * dt);
+                        posX = clampVal(posX + velX * dt * 0.25, dragBounds.minX, dragBounds.maxX);
+                        posY = clampVal(posY + velY * dt * 0.25, dragBounds.minY, dragBounds.maxY);
+                        velX *= damp;
+                        velY *= damp;
+                        tilt += (0 - tilt) * Math.min(1, 8 * dt);
+                        scale += (1.0 - scale) * Math.min(1, 9 * dt);
+                        hoverClock += dt;
+                        hoverOffset = Math.sin(hoverClock * 1.7) * 5.5;
+                        renderActorTransform(posX, posY + hoverOffset, tilt, scale);
+                        ensurePhysicsLoop();
+                    } else if (dragState === "returning") {
+                        retProgress = Math.min(1, retProgress + dt / retDuration);
+                        const p = retProgress;
+                        // Smooth quintic ease-in-out for unhurried feather-soft settle home
+                        const eased = p < 0.5
+                            ? 16 * p * p * p * p * p
+                            : 1 - Math.pow(-2 * p + 2, 5) / 2;
+                        const remain = 1 - eased;
+                        const arcLift = -Math.sin(Math.PI * p) * Math.min(26, Math.hypot(retStartX, retStartY) * 0.075);
+                        posX = retStartX * remain;
+                        posY = retStartY * remain + arcLift;
+                        const homeDirTilt = clampVal(-retStartX * 0.015, -7, 7) * Math.sin(Math.PI * p);
+                        tilt = retStartTilt * remain + homeDirTilt;
+                        scale = 1 + (retStartScale - 1) * remain;
+                        renderActorTransform(posX, posY, tilt, scale);
+
+                        if (retProgress >= 1) {
+                            dragState = "rest";
+                            posX = 0;
+                            posY = 0;
+                            tilt = 0;
+                            scale = 1;
+                            hoverOffset = 0;
+                            devDragActor.style.transform = "";
+                            devDragActor.classList.remove("is-engaged", "is-dragging");
+                            if (rightSceneEl) rightSceneEl.classList.remove("is-interacting");
+                            if (cartoonStageEl) cartoonStageEl.classList.remove("is-away");
+                        } else {
+                            ensurePhysicsLoop();
+                        }
+                    }
+                }
+
+                devDragActor.addEventListener("pointerdown", (e) => {
+                    if (e.pointerType === "mouse" && e.button !== 0) return;
+                    e.preventDefault();
+                    if (returnTimer) {
+                        clearTimeout(returnTimer);
+                        returnTimer = null;
+                    }
+                    computeSafeBounds();
+                    if (dragState === "idle_drop") {
+                        posY += hoverOffset;
+                        hoverOffset = 0;
+                    }
+                    activePointerId = e.pointerId;
+                    dragState = "dragging";
+                    dragStartX = e.clientX;
+                    dragStartY = e.clientY;
+                    originX = posX;
+                    originY = posY;
+                    targetX = posX;
+                    targetY = posY;
+                    velX = 0;
+                    velY = 0;
+                    devDragActor.classList.add("is-engaged", "is-dragging");
+                    if (rightSceneEl) rightSceneEl.classList.add("is-interacting");
+                    if (cartoonStageEl) cartoonStageEl.classList.add("is-away");
+                    if (devDragActor.setPointerCapture) {
+                        try { devDragActor.setPointerCapture(e.pointerId); } catch (_) { }
+                    }
+                    ensurePhysicsLoop();
+                });
+
+                window.addEventListener("pointermove", (e) => {
+                    if (dragState !== "dragging" || e.pointerId !== activePointerId) return;
+                    targetX = clampVal(originX + (e.clientX - dragStartX), dragBounds.minX, dragBounds.maxX);
+                    targetY = clampVal(originY + (e.clientY - dragStartY), dragBounds.minY, dragBounds.maxY);
+                }, { passive: true });
+
+                function handleDragRelease(e) {
+                    if (dragState !== "dragging" || (e.pointerId !== undefined && e.pointerId !== activePointerId)) return;
+                    if (devDragActor.releasePointerCapture && activePointerId !== null) {
+                        try { devDragActor.releasePointerCapture(activePointerId); } catch (_) { }
+                    }
+                    activePointerId = null;
+                    dragState = "idle_drop";
+                    hoverClock = 0;
+                    devDragActor.classList.remove("is-dragging");
+                    scheduleSlowReturn();
+                    ensurePhysicsLoop();
+                }
+
+                window.addEventListener("pointerup", handleDragRelease);
+                window.addEventListener("pointercancel", handleDragRelease);
+            }
+        })();
     </script>
 </body>
 
