@@ -16,6 +16,7 @@
         href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
     <link rel="preload" as="image" href="images/user.png">
+    <link rel="preload" as="image" href="images/about-portrait.png">
     <link rel="preload" as="image" href="images/dev-hero-body.png">
     <link rel="preload" as="image" href="images/dev-hero-hand.png">
     <link rel="stylesheet" href="style.css">
@@ -595,9 +596,13 @@
 
                             <h2 class="about-display-title">
                                 Full Stack<br>
-                                <span class="title-rose">Developer</span>
+                                <span class="about-type-line" id="aboutRoleLine">
+                                    <span class="title-rose about-type-word" id="aboutRoleWord"
+                                        aria-live="off">Developer</span><span class="about-type-caret"
+                                        id="aboutRoleCaret" aria-hidden="true"></span>
+                                </span>
                             </h2>
-                            <span class="title-rose-underline" aria-hidden="true"></span>
+                            <span class="title-rose-underline" id="aboutRoleUnderline" aria-hidden="true"></span>
 
                             <p class="about-lead-copy">
                                 I build modern, scalable ERP platforms, SaaS systems, and AI-powered web applications
@@ -650,7 +655,7 @@
                                 <div class="portrait-tilt-card" id="aboutPortraitParallax">
                                     <div class="portrait-card-bg" aria-hidden="true"></div>
                                     <div class="portrait-photo-clip">
-                                        <img class="about-user-photo" src="images/user.png"
+                                        <img class="about-user-photo" src="images/about-portrait.png"
                                             alt="Lokesh Wagh - Full Stack Developer" loading="eager" decoding="sync"
                                             fetchpriority="high" />
                                     </div>
@@ -2885,6 +2890,163 @@
                 window.addEventListener("pointerup", handleDragRelease);
                 window.addEventListener("pointercancel", handleDragRelease);
             }
+        })();
+
+        // Smooth Responsive About Role Typewriter ("Developer" <-> "Engineer")
+        (function () {
+            const wordEl = document.getElementById("aboutRoleWord");
+            const caretEl = document.getElementById("aboutRoleCaret");
+            const underlineEl = document.getElementById("aboutRoleUnderline");
+            const aboutSection = document.getElementById("about");
+            if (!wordEl || !aboutSection) return;
+
+            const roles = ["Developer", "Engineer"];
+
+            let roleIdx = 0;
+            let charIdx = roles[0].length;
+            let phase = "hold"; // "hold" | "deleting" | "gap" | "typing"
+            let holdDuration = 1150;
+            let timerAcc = 0;
+            let lastTs = 0;
+            let rafId = null;
+            let inView = false;
+
+            function syncVisuals(word, count, active) {
+                wordEl.textContent = word.slice(0, count);
+                const progress = word.length ? count / word.length : 0;
+
+                if (caretEl) {
+                    caretEl.classList.toggle("is-typing", active);
+                }
+
+                if (underlineEl) {
+                    const scale = (0.44 + 0.56 * progress).toFixed(3);
+                    underlineEl.style.transform = `scaleX(${scale})`;
+                    underlineEl.classList.toggle("is-complete", count === word.length);
+                }
+            }
+
+            function getNextDelay() {
+                const current = roles[roleIdx];
+                const p = current.length ? charIdx / current.length : 0;
+                if (phase === "typing") {
+                    return 64 + 34 * Math.pow(Math.abs(2 * p - 1), 1.4);
+                }
+                if (phase === "deleting") {
+                    return 36 + 22 * Math.pow(p, 1.3);
+                }
+                if (phase === "gap") {
+                    return 260;
+                }
+                return holdDuration;
+            }
+
+            function stepState() {
+                const current = roles[roleIdx];
+
+                if (phase === "hold") {
+                    phase = "deleting";
+                    holdDuration = 2100;
+                    syncVisuals(current, charIdx, true);
+                    return;
+                }
+
+                if (phase === "deleting") {
+                    if (charIdx > 0) {
+                        charIdx -= 1;
+                        syncVisuals(current, charIdx, true);
+                    }
+                    if (charIdx === 0) {
+                        phase = "gap";
+                        syncVisuals(current, 0, true);
+                    }
+                    return;
+                }
+
+                if (phase === "gap") {
+                    roleIdx = (roleIdx + 1) % roles.length;
+                    phase = "typing";
+                    charIdx = 0;
+                    syncVisuals(roles[roleIdx], 0, true);
+                    return;
+                }
+
+                if (phase === "typing") {
+                    if (charIdx < current.length) {
+                        charIdx += 1;
+                        const done = charIdx === current.length;
+                        syncVisuals(current, charIdx, !done);
+                        if (done) {
+                            phase = "hold";
+                        }
+                    }
+                }
+            }
+
+            function frame(ts) {
+                rafId = null;
+                if (!inView || document.hidden) {
+                    lastTs = 0;
+                    return;
+                }
+
+                if (!lastTs) {
+                    lastTs = ts;
+                } else {
+                    const dt = Math.min(80, ts - lastTs);
+                    lastTs = ts;
+                    timerAcc += dt;
+
+                    const targetDelay = getNextDelay();
+                    if (timerAcc >= targetDelay) {
+                        timerAcc -= targetDelay;
+                        if (timerAcc > 120) timerAcc = 0;
+                        stepState();
+                    }
+                }
+
+                rafId = requestAnimationFrame(frame);
+            }
+
+            function startLoop() {
+                if (inView && !document.hidden && !rafId) {
+                    lastTs = 0;
+                    rafId = requestAnimationFrame(frame);
+                }
+            }
+
+            function stopLoop() {
+                if (rafId) {
+                    cancelAnimationFrame(rafId);
+                    rafId = null;
+                }
+                lastTs = 0;
+            }
+
+            syncVisuals(roles[0], roles[0].length, false);
+
+            if ("IntersectionObserver" in window) {
+                const observer = new IntersectionObserver((entries) => {
+                    for (const entry of entries) {
+                        if (entry.isIntersecting) {
+                            inView = true;
+                            startLoop();
+                        } else {
+                            inView = false;
+                            stopLoop();
+                        }
+                    }
+                }, { threshold: 0.08 });
+                observer.observe(aboutSection);
+            } else {
+                inView = true;
+                startLoop();
+            }
+
+            document.addEventListener("visibilitychange", () => {
+                if (document.hidden) stopLoop();
+                else startLoop();
+            });
         })();
     </script>
 </body>
